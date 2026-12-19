@@ -1,0 +1,185 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: taz_mapper_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-taz_mapper}
+      POSTGRES_USER: ${POSTGRES_USER:-taz_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-taz_password}
+    volumes:
+      - postgis_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-taz_user} -d ${POSTGRES_DB:-taz_mapper}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: taz_mapper_redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: taz_mapper_backend
+    restart: unless-stopped
+    env_file:
+      - .env.example
+    environment:
+      POSTGRES_HOST: db
+      REDIS_URL: redis://redis:6379/0
+      CELERY_BROKER_URL: redis://redis:6379/0
+      CELERY_RESULT_BACKEND: redis://redis:6379/1
+      PELIAS_BASE_URL: http://pelias-api:4000
+    volumes:
+      - ./backend:/app
+      - media_data:/app/media
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: >
+      sh -c "python manage.py migrate --noinput &&
+             python manage.py collectstatic --noinput &&
+             gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers 3 --timeout 180"
+    ports:
+      - "8000:8000"
+
+  celery-worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: taz_mapper_celery
+    restart: unless-stopped
+    env_file:
+      - .env.example
+    environment:
+      POSTGRES_HOST: db
+      REDIS_URL: redis://redis:6379/0
+      CELERY_BROKER_URL: redis://redis:6379/0
+      CELERY_RESULT_BACKEND: redis://redis:6379/1
+      PELIAS_BASE_URL: http://pelias-api:4000
+    volumes:
+      - ./backend:/app
+      - media_data:/app/media
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: celery -A config worker --loglevel=info --concurrency=2
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: taz_mapper_frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+
+  nginx:
+    image: nginx:1.27-alpine
+    container_name: taz_mapper_nginx
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - media_data:/app/media:ro
+    depends_on:
+      - backend
+      - frontend
+
+  # ==========================================================
+  # Optional Self-Hosted Pelias Geocoding Stack (India)
+  # Start with: docker compose --profile pelias up -d
+  # See pelias/README.md for OSM + GeoNames import commands.
+  # ==========================================================
+  pelias-elasticsearch:
+    profiles: ["pelias"]
+    image: pelias/elasticsearch:7.17.13
+    container_name: pelias_elasticsearch
+    restart: unless-stopped
+    environment:
+      - discovery.type=single-node
+      - "ES_JAVA_OPTS=-Xms4g -Xmx4g"
+      - xpack.security.enabled=false
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+      nofile:
+        soft: 65536
+        hard: 65536
+    volumes:
+      - pelias_es_data:/usr/share/elasticsearch/data
+    ports:
+      - "9200:9200"
+
+  pelias-placeholder:
+    profiles: ["pelias"]
+    image: pelias/placeholder:master
+    container_name: pelias_placeholder
+    restart: unless-stopped
+    environment:
+      - PORT=4100
+    volumes:
+      - ./pelias/data/placeholder:/data/placeholder
+      - ./pelias/pelias.json:/code/pelias.json:ro
+
+  pelias-pip:
+    profiles: ["pelias"]
+    image: pelias/pip-service:master
+    container_name: pelias_pip
+    restart: unless-stopped
+    environment:
+      - PORT=4200
+    volumes:
+      - ./pelias/data/whosonfirst:/data/whosonfirst
+      - ./pelias/pelias.json:/code/pelias.json:ro
+
+  pelias-interpolation:
+    profiles: ["pelias"]
+    image: pelias/interpolation:master
+    container_name: pelias_interpolation
+    restart: unless-stopped
+    environment:
+      - PORT=4300
+    volumes:
+      - ./pelias/data/interpolation:/data/interpolation
+      - ./pelias/pelias.json:/code/pelias.json:ro
+
+  pelias-api:
+    profiles: ["pelias"]
+    image: pelias/api:master
+    container_name: pelias_api
+    restart: unless-stopped
+    depends_on:
+      - pelias-elasticsearch
+    environment:
+      - PORT=4000
+    volumes:
+      - ./pelias/pelias.json:/code/pelias.json:ro
+    ports:
+      - "4000:4000"
+
+volumes:
+  postgis_data:
+  media_data:
+  pelias_es_data:

@@ -1,0 +1,75 @@
+{
+  "logger": {
+    "level": "info",
+    "timestamp": false
+  },
+  "esclient": {
+    "apiVersion": "7.x",
+    "hosts": [
+      {
+        "host": "pelias-elasticsearch",
+        "port": 9200
+      }
+    ]
+  },
+  "elasticsearch": {
+    "settings": {
+      "index": {
+        "refresh_interval": "10s",
+        "number_of_replicas": "0",
+        "number_of_shards": "2"
+      }
+    }
+  },
+  "api": {
+    "services": {
+      "placeholder": {
+        "url": "http://pelias-placeholder:4100"
+      },
+      "pip": {
+        "url": "http://pelias-pip:4200"
+      },
+      "interpolation": {
+        "url": "http://pelias-interpolation:4300"
+      }
+    },
+    "defaultParameters": {
+      "boundary.country": "IND",
+      "lang": "en"
+    }
+  },
+  "imports": {
+    "adminLookup": {
+      "enabled": true
+    },
+    "geonames": {
+      "datapath": "/data/geonames",
+      "countryCode": "IN",
+      "adminLookup": true
+    },
+    "openstreetmap": {
+      "datapath": "/data/openstreetmap",
+      "leveldb": "/data/tmp/leveldb",
+      "import": [
+        {
+          "filename": "india-latest.osm.pbf"
+        }
+      ],
+      "adminLookup": true
+    },
+    "whosonfirst": {
+      "datapath": "/data/whosonfirst",
+      "countryCode": "IN",
+      "importPostalcodes": true
+    },
+    "interpolation": {
+      "datapath": "/data/interpolation",
+      "download": {
+        "tiger": false
+      }
+    },
+    "placeholder": {
+      "datapath": "/data/placeholder"
+    }
+  }
+}
