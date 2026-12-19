@@ -191,7 +191,7 @@ class ODUploadViewSet(viewsets.ModelViewSet):
     def export(self, request, pk=None):
         """Download original OD file enriched with TAZ IDs, coordinates, confidence, and method."""
         upload = self.get_object()
-        fmt = (request.query_params.get("format") or "xlsx").lower()
+        fmt = (request.query_params.get("file_format") or request.query_params.get("format") or "xlsx").lower()
         stem = upload.filename.rsplit(".", 1)[0]
 
         if fmt == "csv":

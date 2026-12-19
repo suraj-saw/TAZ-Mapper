@@ -154,11 +154,26 @@ class LocationNLPExtractor:
     ) -> ExtractedLocation:
         """Extract structured geographical entities from an informal Indian location string."""
         raw = str(raw_text or "").strip()
-        norm_no_country, _ = strip_country_suffix(raw)
+        # Capture parenthesized locality hint before normalize_text strips parentheses
+        # e.g. "Ashapuri Society (Udhna)" -> base="Ashapuri Society", paren_hint="Udhna"
+        paren_hint: Optional[str] = None
+        paren_match = re.search(r"\(([^()]{2,60})\)\s*$", raw)
+        raw_for_norm = raw
+        if paren_match:
+            hint_text = paren_match.group(1).strip()
+            if hint_text and not hint_text.isdigit():
+                paren_hint = normalize_text(hint_text)
+                raw_for_norm = raw[:paren_match.start()].strip(" ,-")
+
+        norm_no_country, _ = strip_country_suffix(raw_for_norm)
         result = ExtractedLocation(raw_text=raw, normalized_text=norm_no_country)
 
         if not norm_no_country:
-            return result
+            if paren_hint:
+                result.normalized_text = paren_hint
+                norm_no_country = paren_hint
+            else:
+                return result
 
         # Extract PIN code first
         pincode = extract_pincode(norm_no_country)
@@ -219,13 +234,28 @@ class LocationNLPExtractor:
         if remaining_segments:
             if not result.place_name:
                 result.place_name = remaining_segments[0].title()
-            if len(remaining_segments) == 2 and not result.city:
-                result.city = remaining_segments[1].title()
+            if len(remaining_segments) == 2:
+                seg2 = remaining_segments[1].title()
+                # If a dataset/user context_city is set and segment 2 is NOT that city,
+                # segment 2 is usually a parent locality (e.g. "Satyanagar Society, Udhna" in Surat),
+                # NOT a different city name.
+                if context_city and seg2.lower() != context_city.strip().lower():
+                    if not result.locality:
+                        result.locality = seg2
+                elif not result.city:
+                    result.city = seg2
             elif len(remaining_segments) >= 3:
                 if not result.locality:
                     result.locality = remaining_segments[1].title()
                 if not result.city:
                     result.city = remaining_segments[-1].title()
+
+        # Apply parenthesized hint as locality (or city if it matches context_city)
+        if paren_hint and not result.locality:
+            if context_city and paren_hint.lower() == context_city.strip().lower():
+                result.city = context_city.strip().title()
+            else:
+                result.locality = paren_hint.title()
 
         # Apply user/dataset geographical context when not explicitly specified
         if not result.city and context_city:

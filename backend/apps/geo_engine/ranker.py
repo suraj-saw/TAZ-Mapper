@@ -112,6 +112,7 @@ class GeoCandidate:
             "score": round(self.score, 4),
             "score_breakdown": {k: round(v, 4) for k, v in self.score_breakdown.items()},
             "spatially_compatible": self.spatially_compatible,
+            "metadata": self.metadata,
         }
 
 
@@ -199,6 +200,9 @@ class HybridCandidateRanker:
         compatible = ENTITY_COMPATIBILITY.get(q_type, set())
         if c_type in compatible:
             return 0.8
+        # Strongly separate locality queries from road/street matches so "Udhna" doesn't resolve to "Udhna Road"
+        if q_type == "locality" and c_type in ("road", "street", "highway"):
+            return 0.05
         return 0.25
 
     def _geo_relevance_score(

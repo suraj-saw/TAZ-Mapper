@@ -13,6 +13,7 @@ import {
   RefreshCw,
   Search,
   Upload,
+  X,
 } from "lucide-react";
 import { api } from "./services/api";
 import { StepIndicator } from "./components/StepIndicator";
@@ -83,6 +84,7 @@ export default function App() {
   const [defaultState, setDefaultState] = useState("");
   const [defaultCity, setDefaultCity] = useState("");
   const [tazGeoJson, setTazGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [deletingDatasetId, setDeletingDatasetId] = useState<string | null>(null);
 
   // Step 2: OD Upload state
   const [odFile, setOdFile] = useState<File | null>(null);
@@ -205,6 +207,42 @@ export default function App() {
       setError(err instanceof Error ? err.message : "Failed to import TAZ dataset.");
     } finally {
       setBusy(false);
+    }
+  }
+
+  async function handleDeleteDataset(ds: TAZDataset) {
+    const confirmed = window.confirm(
+      `Delete TAZ dataset "${ds.dataset_name}" (${ds.valid_feature_count} zones)? Any associated OD uploads and mapping results will also be deleted.`
+    );
+    if (!confirmed) return;
+
+    try {
+      setDeletingDatasetId(ds.id);
+      setError(null);
+      await api.deleteDataset(ds.id);
+      const remaining = datasets.filter((d) => d.id !== ds.id);
+      setDatasets(remaining);
+
+      if (selectedDataset?.id === ds.id) {
+        const next = remaining[0] || null;
+        setSelectedDataset(next);
+        setCtxState(next?.default_state || "");
+        setCtxCity(next?.default_city || "");
+        setTazGeoJson(null);
+        setCurrentUpload(null);
+        setOdPreview(null);
+        setOdFile(null);
+        setResults([]);
+        setResultsCount(0);
+        setMapPoints([]);
+        if (!next) {
+          setMaxReachedStep(1);
+        }
+      }
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Failed to delete TAZ dataset.");
+    } finally {
+      setDeletingDatasetId(null);
     }
   }
 
@@ -443,33 +481,55 @@ export default function App() {
                   )}
                   {datasets.map((ds) => {
                     const active = selectedDataset?.id === ds.id;
+                    const isDeleting = deletingDatasetId === ds.id;
                     return (
-                      <button
-                        key={ds.id}
-                        type="button"
-                        onClick={() => {
-                          setSelectedDataset(ds);
-                          setCtxState(ds.default_state || "");
-                          setCtxCity(ds.default_city || "");
-                          setMaxReachedStep((m) => Math.max(m, 2));
-                          setStep(2);
-                        }}
-                        className={`w-full rounded-lg border p-3 text-left transition ${
-                          active
-                            ? "border-indigo-500 bg-indigo-50/60"
-                            : "border-slate-200 hover:border-indigo-300 hover:bg-slate-50"
-                        }`}
-                      >
-                        <div className="text-sm font-semibold text-slate-900">{ds.dataset_name}</div>
-                        <div className="mt-0.5 text-xs text-slate-500">
-                          {ds.valid_feature_count} zones &middot; {ds.coordinate_reference_system}
-                        </div>
-                        {(ds.default_city || ds.default_state) && (
-                          <div className="mt-1 text-[11px] text-indigo-700">
-                            {[ds.default_city, ds.default_state].filter(Boolean).join(", ")}
+                      <div key={ds.id} className="group relative">
+                        <button
+                          type="button"
+                          disabled={isDeleting}
+                          onClick={() => {
+                            setSelectedDataset(ds);
+                            setCtxState(ds.default_state || "");
+                            setCtxCity(ds.default_city || "");
+                            setMaxReachedStep((m) => Math.max(m, 2));
+                            setStep(2);
+                          }}
+                          className={`w-full rounded-lg border p-3 pr-9 text-left transition disabled:opacity-60 ${
+                            active
+                              ? "border-indigo-500 bg-indigo-50/60"
+                              : "border-slate-200 hover:border-indigo-300 hover:bg-slate-50"
+                          }`}
+                        >
+                          <div className="text-sm font-semibold text-slate-900">{ds.dataset_name}</div>
+                          <div className="mt-0.5 text-xs text-slate-500">
+                            {ds.valid_feature_count} zones &middot; {ds.coordinate_reference_system}
                           </div>
-                        )}
-                      </button>
+                          {(ds.default_city || ds.default_state) && (
+                            <div className="mt-1 text-[11px] text-indigo-700">
+                              {[ds.default_city, ds.default_state].filter(Boolean).join(", ")}
+                            </div>
+                          )}
+                        </button>
+                        <button
+                          type="button"
+                          disabled={isDeleting}
+                          aria-label={`Delete ${ds.dataset_name}`}
+                          title="Delete dataset"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            handleDeleteDataset(ds);
+                          }}
+                          className={`absolute right-2 top-2 rounded-md p-1 text-slate-400 transition hover:bg-red-50 hover:text-red-600 focus:opacity-100 focus:outline-none focus:ring-2 focus:ring-red-300 ${
+                            isDeleting ? "opacity-100" : "opacity-0 group-hover:opacity-100"
+                          }`}
+                        >
+                          {isDeleting ? (
+                            <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                          ) : (
+                            <X className="h-3.5 w-3.5" />
+                          )}
+                        </button>
+                      </div>
                     );
                   })}
                 </div>

@@ -18,6 +18,23 @@ logger = logging.getLogger(__name__)
 _TO_METRIC = Transformer.from_crs("EPSG:4326", "EPSG:3857", always_xy=True).transform
 
 
+def _is_mostly_textual(features: List[Dict], key: str, sample_size: int = 25) -> bool:
+    """Return True if non-empty sample values for `key` are predominantly alphabetic text (not numeric codes)."""
+    non_empty = 0
+    alpha_count = 0
+    for feat in features[:sample_size]:
+        val = (feat.get("properties") or {}).get(key)
+        if val is None:
+            continue
+        s = str(val).strip()
+        if not s:
+            continue
+        non_empty += 1
+        if any(ch.isalpha() for ch in s):
+            alpha_count += 1
+    return non_empty > 0 and (alpha_count / non_empty) >= 0.6
+
+
 def detect_property_fields(features: List[Dict]) -> Tuple[List[str], Optional[str], Optional[str]]:
     """Inspect GeoJSON feature properties and guess likely TAZ ID and Name columns."""
     if not features:
@@ -26,11 +43,36 @@ def detect_property_fields(features: List[Dict]) -> Tuple[List[str], Optional[st
     keys = list(props.keys())
 
     id_candidates = ["taz_id", "TAZ_ID", "tazid", "TAZID", "zone_id", "ZONE_ID", "id", "ID", "fid", "objectid"]
-    name_candidates = ["taz_name", "TAZ_NAME", "tazname", "name", "NAME", "zone_name", "ZONE_NAME", "locality", "label"]
+    name_candidates = ["taz_name", "TAZ_NAME", "tazname", "zone_name", "ZONE_NAME", "ward_name", "ward_n", "name", "NAME", "locality", "label"]
+    skip_name_keys = {"description", "description2", "timestamp", "begin", "end", "altitudemode", "icon"}
 
     lower_map = {k.lower(): k for k in keys}
     guessed_id = next((lower_map[c.lower()] for c in id_candidates if c.lower() in lower_map), keys[0] if keys else None)
-    guessed_name = next((lower_map[c.lower()] for c in name_candidates if c.lower() in lower_map), keys[1] if len(keys) > 1 else guessed_id)
+
+    # 1. Exact priority candidate that actually contains textual names (avoids numeric "Name": "105")
+    guessed_name = next(
+        (lower_map[c.lower()] for c in name_candidates if c.lower() in lower_map and _is_mostly_textual(features, lower_map[c.lower()])),
+        None,
+    )
+    # 2. Any textual property whose key suggests a ward/zone/area/name label
+    if not guessed_name:
+        for k in keys:
+            kl = k.lower()
+            if k == guessed_id or kl in skip_name_keys:
+                continue
+            if any(tok in kl for tok in ("ward", "zone", "area", "local", "name", "label", "title")) and _is_mostly_textual(features, k):
+                guessed_name = k
+                break
+    # 3. Fallback to first textual non-metadata column
+    if not guessed_name:
+        for k in keys:
+            if k != guessed_id and k.lower() not in skip_name_keys and _is_mostly_textual(features, k):
+                guessed_name = k
+                break
+    # 4. Legacy fallback
+    if not guessed_name:
+        guessed_name = next((lower_map[c.lower()] for c in name_candidates if c.lower() in lower_map), keys[1] if len(keys) > 1 else guessed_id)
+
     return keys, guessed_id, guessed_name
 
 
@@ -59,9 +101,17 @@ def _build_reprojector(crs_str: str):
         return None
 
 
+def _to_2d(geom):
+    """Strip Z/M coordinates so PostGIS 2D MultiPolygonField accepts KML-exported 3D GeoJSON."""
+    if getattr(geom, "has_z", False):
+        return shapely_transform(lambda x, y, *_: (x, y), geom)
+    return geom
+
+
 def _ensure_multipolygon(geom) -> Optional[MultiPolygon]:
     if geom is None or geom.is_empty:
         return None
+    geom = _to_2d(geom)
     if not geom.is_valid:
         geom = geom.buffer(0)
     if geom.is_empty:
@@ -176,6 +226,7 @@ def import_taz_geojson(
             properties=props,
         )
         if settings.USE_POSTGIS:
+            # pyrefly: ignore[missing-import]
             from django.contrib.gis.geos import GEOSGeometry
 
             kwargs["geometry"] = GEOSGeometry(mp.wkt, srid=4326)

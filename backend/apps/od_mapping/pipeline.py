@@ -170,6 +170,9 @@ def process_od_upload(upload: ODUpload) -> ODUpload:
         resolved_count = 0
         total_unique = max(len(unique_map), 1)
 
+        # Build lookup of TAZ boundaries by taz_id for direct multi-TAZ name matches
+        boundary_by_id = {b.taz_id: b for b in boundaries_qs}
+
         for idx, (norm_key, raw_example) in enumerate(unique_map.items(), start=1):
             resolution, was_hit = resolver.resolve_one(raw_example)
             if was_hit:
@@ -179,19 +182,54 @@ def process_od_upload(upload: ODUpload) -> ODUpload:
             res_status = resolution.get("resolution_status", "unmatched")
 
             if selected and res_status in ("resolved", "ambiguous"):
-                assignment = assigner.assign(
-                    lat=selected.get("latitude"),
-                    lon=selected.get("longitude"),
-                    geometry_wkt=selected.get("geometry_wkt") or None,
-                    entity_type=selected.get("entity_type", "unknown"),
-                    road_policy=upload.road_policy,
-                    locality_policy=upload.locality_policy,
-                    max_nearest_distance_m=upload.max_nearest_distance_m,
-                )
-                # Preserve ambiguity if candidate ranking itself was ambiguous
-                if res_status == "ambiguous" and assignment.status == "mapped":
-                    assignment.status = "ambiguous"
-                    assignment.notes = (assignment.notes + " Candidate ranking flagged multiple close matches.").strip()
+                matched_taz_ids = (selected.get("metadata") or {}).get("matched_taz_ids") or []
+                matched_objs = [boundary_by_id[tid] for tid in matched_taz_ids if tid in boundary_by_id]
+
+                if matched_objs:
+                    matched_objs.sort(key=lambda b: float(b.area_sq_km or 0.0), reverse=True)
+                    total_area = sum(float(b.area_sq_km or 0.0) for b in matched_objs)
+                    if total_area > 0:
+                        weights = [
+                            {"taz_id": b.taz_id, "taz_name": b.taz_name, "weight": round(float(b.area_sq_km or 0.0) / total_area, 4)}
+                            for b in matched_objs
+                        ]
+                    else:
+                        equal_w = round(1.0 / len(matched_objs), 4)
+                        weights = [
+                            {"taz_id": b.taz_id, "taz_name": b.taz_name, "weight": equal_w}
+                            for b in matched_objs
+                        ]
+                    primary = matched_objs[0]
+                    is_multi = len(matched_objs) > 1
+                    assignment = AssignmentResult(
+                        taz_db_id=primary.id,
+                        taz_id=primary.taz_id,
+                        taz_name=primary.taz_name,
+                        mapping_method="taz_name_area_weighted" if is_multi else "taz_name_match",
+                        status="ambiguous" if is_multi else "mapped",
+                        distance_m=0.0,
+                        intersecting_taz_count=len(matched_objs),
+                        weighted_assignments=weights,
+                        notes=(
+                            f"Matched {len(matched_objs)} TAZ boundaries by name; area weights assigned."
+                            if is_multi
+                            else "Matched TAZ boundary by name."
+                        ),
+                    )
+                else:
+                    assignment = assigner.assign(
+                        lat=selected.get("latitude"),
+                        lon=selected.get("longitude"),
+                        geometry_wkt=selected.get("geometry_wkt") or None,
+                        entity_type=selected.get("entity_type", "unknown"),
+                        road_policy=upload.road_policy,
+                        locality_policy=upload.locality_policy,
+                        max_nearest_distance_m=upload.max_nearest_distance_m,
+                    )
+                    # Preserve ambiguity if candidate ranking itself was ambiguous
+                    if res_status == "ambiguous" and assignment.status == "mapped":
+                        assignment.status = "ambiguous"
+                        assignment.notes = (assignment.notes + " Candidate ranking flagged multiple close matches.").strip()
                 resolved_count += 1
             else:
                 assignment = AssignmentResult(

@@ -25,6 +25,7 @@ npm-debug.log*
 
 # Docker / Pelias Data
 pelias/data/
+datasets/
 *.osm.pbf
 *.zip
 

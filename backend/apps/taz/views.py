@@ -1,4 +1,5 @@
 import json
+import logging
 from shapely import wkt as shapely_wkt
 from shapely.geometry import mapping
 from rest_framework import status, viewsets
@@ -9,6 +10,8 @@ from rest_framework.response import Response
 from .importer import detect_property_fields, import_taz_geojson, load_geojson_from_bytes
 from .models import TAZBoundary, TAZDataset
 from .serializers import TAZBoundarySerializer, TAZDatasetSerializer
+
+logger = logging.getLogger(__name__)
 
 
 class TAZDatasetViewSet(viewsets.ModelViewSet):
@@ -72,6 +75,15 @@ class TAZDatasetViewSet(viewsets.ModelViewSet):
             dataset = import_taz_geojson(dataset, geojson_data, id_field=id_field, name_field=name_field)
         except ValueError as exc:
             return Response({"error": str(exc), "dataset_id": str(dataset.id)}, status=status.HTTP_400_BAD_REQUEST)
+        except Exception as exc:
+            logger.exception("Unexpected error importing TAZ dataset %s", dataset.id)
+            dataset.processing_status = "failed"
+            dataset.error_message = str(exc)
+            dataset.save(update_fields=["processing_status", "error_message"])
+            return Response(
+                {"error": f"Import failed: {exc}", "dataset_id": str(dataset.id)},
+                status=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            )
 
         return Response(TAZDatasetSerializer(dataset).data, status=status.HTTP_201_CREATED)
 

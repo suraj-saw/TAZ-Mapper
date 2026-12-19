@@ -1,0 +1,1081 @@
+﻿Row_Index,Role,Original_Location,TAZ_ID,TAZ_Name,Weight,Mapping_Method,Status
+1,origin,Mumbai,,NA,0.0,outside_boundary,outside_boundary
+1,destination,Amroli,113,78,1.0,point_in_polygon,mapped
+2,origin,Dindoli,110,72,1.0,point_in_polygon,mapped
+2,destination,Bharuch,,NA,0.0,outside_boundary,outside_boundary
+3,origin,Bombay Market,,NA,0.0,outside_boundary,outside_boundary
+3,destination,Vadodara,,NA,0.0,outside_boundary,outside_boundary
+4,origin,Udhna,73,22,1.0,road_max_length_overlap,mapped
+4,destination,Delhi,,NA,0.0,outside_boundary,outside_boundary
+5,origin,Kadodara,,NA,0.0,outside_boundary,outside_boundary
+5,destination,Ahmedabad,,NA,0.0,outside_boundary,outside_boundary
+6,origin,Pasodara,,NA,0.0,unresolved_location,unmatched
+6,destination,Nashik,,NA,0.0,outside_boundary,outside_boundary
+7,origin,Katargam,96,7,1.0,point_in_polygon,mapped
+7,destination,Bandra,,NA,0.0,outside_boundary,outside_boundary
+8,origin,Amroli,113,78,1.0,point_in_polygon,mapped
+8,destination,Amritsar,,NA,0.0,outside_boundary,outside_boundary
+9,origin,Dumas,,NA,0.0,outside_boundary,outside_boundary
+9,destination,Mumbai,,NA,0.0,outside_boundary,outside_boundary
+10,origin,Bardoli,,NA,0.0,outside_boundary,outside_boundary
+10,destination,Kota,,NA,0.0,outside_boundary,outside_boundary
+11,origin,Olpad,,NA,0.0,outside_boundary,outside_boundary
+11,destination,New Delhi,,NA,0.0,outside_boundary,outside_boundary
+12,origin,Vesu,42,91,1.0,road_max_length_overlap,mapped
+12,destination,Ludhiana,,NA,0.0,outside_boundary,outside_boundary
+13,origin,Zampa Bazar,,NA,0.0,outside_boundary,outside_boundary
+13,destination,Jaipur,,NA,0.0,outside_boundary,outside_boundary
+14,origin,Varachha,89,32,1.0,road_max_length_overlap,ambiguous
+14,destination,Jammu,,NA,0.0,outside_boundary,outside_boundary
+15,origin,Parsiwad,104,9,1.0,road_max_length_overlap,mapped
+15,destination,Haridwar,,NA,0.0,outside_boundary,outside_boundary
+16,origin,Textile Market,,NA,0.0,outside_boundary,outside_boundary
+16,destination,Ratnagiri,,NA,0.0,outside_boundary,outside_boundary
+17,origin,Rander,69,14,1.0,point_in_polygon,mapped
+17,destination,Kasaragod,,NA,0.0,outside_boundary,outside_boundary
+18,origin,Rundh,,NA,0.0,outside_boundary,outside_boundary
+18,destination,Mangalore,,NA,0.0,outside_boundary,outside_boundary
+19,origin,Nanpura,77,13,1.0,point_in_polygon,mapped
+19,destination,Jalandhar,,NA,0.0,outside_boundary,outside_boundary
+20,origin,Begampura,,NA,0.0,outside_boundary,outside_boundary
+20,destination,Ambala,,NA,0.0,outside_boundary,outside_boundary
+21,origin,Katargam Darwaja,96,7,1.0,point_in_polygon,mapped
+21,destination,Shoranur,,NA,0.0,outside_boundary,outside_boundary
+22,origin,Chikuwadi,,NA,0.0,unresolved_location,unmatched
+22,destination,Valsad,,NA,0.0,outside_boundary,outside_boundary
+23,origin,Velanja,,NA,0.0,unresolved_location,unmatched
+23,destination,Ratlam,,NA,0.0,outside_boundary,outside_boundary
+24,origin,Hazira,32,75,1.0,road_max_length_overlap,mapped
+24,destination,Nagda,,NA,0.0,outside_boundary,outside_boundary
+25,origin,Airport Surat,,NA,0.0,outside_boundary,outside_boundary
+25,destination,Ujjain,,NA,0.0,outside_boundary,outside_boundary
+26,origin,Ghaludi,,NA,0.0,outside_boundary,outside_boundary
+26,destination,Indore,,NA,0.0,outside_boundary,outside_boundary
+27,origin,Chowk Bazar,,NA,0.0,outside_boundary,outside_boundary
+27,destination,Kadodara,,NA,0.0,outside_boundary,outside_boundary
+28,origin,Surat Airport,,NA,0.0,outside_boundary,outside_boundary
+28,destination,Begampura,,NA,0.0,outside_boundary,outside_boundary
+29,origin,Ved,,NA,0.0,outside_boundary,outside_boundary
+29,destination,Katargam,96,7,1.0,point_in_polygon,mapped
+30,origin,Navsari,33,126,1.0,road_max_length_overlap,mapped
+30,destination,Adajan Patiya,34,59,1.0,point_in_polygon,ambiguous
+31,origin,Kosad,118,62,1.0,point_in_polygon,ambiguous
+31,destination,Udhna,73,22,1.0,road_max_length_overlap,mapped
+32,origin,Adajan,34,59,1.0,point_in_polygon,mapped
+32,destination,Nanpura,77,13,1.0,point_in_polygon,mapped
+33,origin,Kapodra,89,32,1.0,point_in_polygon,mapped
+33,destination,Varachha,89,32,1.0,road_max_length_overlap,ambiguous
+34,origin,Pandesara,,NA,0.0,unresolved_location,unmatched
+34,destination,Katargam Darwaja,96,7,1.0,point_in_polygon,mapped
+35,origin,Hirabag,92,31,1.0,point_in_polygon,mapped
+35,destination,Matawadi,,NA,0.0,unresolved_location,unmatched
+36,origin,Bharthana,118,62,1.0,point_in_polygon,mapped
+36,destination,Ongc Nagar,86,68,1.0,road_max_length_overlap,mapped
+37,origin,City Light,6,100,1.0,road_max_length_overlap,mapped
+37,destination,Vesu,42,91,1.0,road_max_length_overlap,mapped
+38,origin,Bamroli,113,78,1.0,point_in_polygon,mapped
+38,destination,Bombay Market,,NA,0.0,outside_boundary,outside_boundary
+39,origin,Patna,,NA,0.0,outside_boundary,outside_boundary
+39,destination,Navsari Bazar,,NA,0.0,outside_boundary,outside_boundary
+40,origin,Bandra,,NA,0.0,outside_boundary,outside_boundary
+40,destination,Chowk Bazar,,NA,0.0,outside_boundary,outside_boundary
+41,origin,Indore,,NA,0.0,outside_boundary,outside_boundary
+41,destination,Gopipura,103,11,1.0,point_in_polygon,mapped
+42,origin,Ratlam,,NA,0.0,outside_boundary,outside_boundary
+42,destination,Rander,69,14,1.0,point_in_polygon,mapped
+43,origin,Jalgaon,,NA,0.0,outside_boundary,outside_boundary
+43,destination,Limbayat,110,72,1.0,point_in_polygon,ambiguous
+44,origin,Dhule,,NA,0.0,outside_boundary,outside_boundary
+44,destination,"Honey Park, Adajan",54,44,1.0,point_in_polygon,mapped
+45,origin,Thane,,NA,0.0,outside_boundary,outside_boundary
+45,destination,Dumas,,NA,0.0,outside_boundary,outside_boundary
+46,origin,Navi Mumbai,,NA,0.0,outside_boundary,outside_boundary
+46,destination,Dindoli,110,72,1.0,point_in_polygon,mapped
+47,origin,Vasai Virar,,NA,0.0,outside_boundary,outside_boundary
+47,destination,Piplod,5002,89,0.5286,road_max_length_overlap,ambiguous
+47,destination,Piplod,5003,90,0.4714,road_max_length_overlap,ambiguous
+48,origin,Andheri,,NA,0.0,outside_boundary,outside_boundary
+48,destination,Athwa,,NA,0.0,outside_boundary,outside_boundary
+49,origin,Borivali,,NA,0.0,outside_boundary,outside_boundary
+49,destination,Rundh,,NA,0.0,outside_boundary,outside_boundary
+50,origin,Mumbai Central,54,44,1.0,road_max_length_overlap,ambiguous
+50,destination,Adajan,34,59,1.0,point_in_polygon,mapped
+51,origin,Vapi,,NA,0.0,outside_boundary,outside_boundary
+51,destination,City Light,6,100,1.0,road_max_length_overlap,mapped
+52,origin,Vangaon,,NA,0.0,outside_boundary,outside_boundary
+52,destination,Kapodra Char Rasta,,NA,0.0,outside_boundary,outside_boundary
+53,origin,Palghar,,NA,0.0,outside_boundary,outside_boundary
+53,destination,Chikuwadi,,NA,0.0,unresolved_location,unmatched
+54,origin,Kamrej,19,116,1.0,point_in_polygon,mapped
+54,destination,Kosamba,,NA,0.0,outside_boundary,outside_boundary
+55,origin,Sachin,28,127,1.0,point_in_polygon,ambiguous
+55,destination,Vyara,,NA,0.0,outside_boundary,outside_boundary
+56,origin,Ichhapor,,NA,0.0,unresolved_location,unmatched
+56,destination,Satna,,NA,0.0,outside_boundary,outside_boundary
+57,origin,Variyav,,NA,0.0,unresolved_location,unmatched
+57,destination,Ankleshwar,,NA,0.0,outside_boundary,outside_boundary
+58,origin,Ankleshwar,,NA,0.0,outside_boundary,outside_boundary
+58,destination,Lucknow,,NA,0.0,outside_boundary,outside_boundary
+59,origin,Chowk,,NA,0.0,outside_boundary,outside_boundary
+59,destination,Chavaj,,NA,0.0,outside_boundary,outside_boundary
+60,origin,Utran,61,64,1.0,point_in_polygon,mapped
+60,destination,Hazira,32,75,1.0,road_max_length_overlap,mapped
+61,origin,Ahmedabad,,NA,0.0,outside_boundary,outside_boundary
+61,destination,Porbandar,,NA,0.0,outside_boundary,outside_boundary
+62,origin,Raghuvir,,NA,0.0,outside_boundary,outside_boundary
+62,destination,Nemnagar,,NA,0.0,unresolved_location,unmatched
+63,origin,Godadara,108,71,1.0,point_in_polygon,mapped
+63,destination,Borivali,,NA,0.0,outside_boundary,outside_boundary
+64,origin,Vip Circle,,NA,0.0,outside_boundary,outside_boundary
+64,destination,Pal,,NA,0.0,outside_boundary,outside_boundary
+65,origin,Bhubaneswar,,NA,0.0,outside_boundary,outside_boundary
+65,destination,Jodhpur,,NA,0.0,outside_boundary,outside_boundary
+66,origin,Meerut,,NA,0.0,outside_boundary,outside_boundary
+66,destination,Bhuj,,NA,0.0,outside_boundary,outside_boundary
+67,origin,Umargam,,NA,0.0,outside_boundary,outside_boundary
+67,destination,Magdalla,37,96,1.0,point_in_polygon,mapped
+68,origin,Valsad,,NA,0.0,outside_boundary,outside_boundary
+68,destination,Dabholi,68,30,0.5281,road_max_length_overlap,ambiguous
+68,destination,Dabholi,65,29,0.4719,road_max_length_overlap,ambiguous
+69,origin,Jaipur,,NA,0.0,outside_boundary,outside_boundary
+69,destination,Variyav,,NA,0.0,unresolved_location,unmatched
+70,origin,Miyagam,,NA,0.0,outside_boundary,outside_boundary
+70,destination,Chhaprabhatha,62,63,1.0,point_in_polygon,mapped
+71,origin,Bharuch,,NA,0.0,outside_boundary,outside_boundary
+71,destination,Mansarovar,58,79,1.0,point_in_polygon,mapped
+72,origin,Kosamba,,NA,0.0,outside_boundary,outside_boundary
+72,destination,Utran,61,64,1.0,point_in_polygon,mapped
+73,origin,Palej,,NA,0.0,outside_boundary,outside_boundary
+73,destination,Noida,,NA,0.0,outside_boundary,outside_boundary
+74,origin,Jodhpur,,NA,0.0,outside_boundary,outside_boundary
+74,destination,Sachin,28,127,1.0,point_in_polygon,ambiguous
+75,origin,Mirzapur,,NA,0.0,outside_boundary,outside_boundary
+75,destination,Parvat Patiya,,NA,0.0,outside_boundary,outside_boundary
+76,origin,Bilimora,,NA,0.0,outside_boundary,outside_boundary
+76,destination,Chowk,,NA,0.0,outside_boundary,outside_boundary
+77,origin,Panoli,,NA,0.0,outside_boundary,outside_boundary
+77,destination,Raghuvir,,NA,0.0,outside_boundary,outside_boundary
+78,origin,Salabatpura,76,2,1.0,point_in_polygon,ambiguous
+78,destination,Kamrej,19,116,1.0,point_in_polygon,mapped
+79,origin,Galemandi,,NA,0.0,unresolved_location,unmatched
+79,destination,Bhestan,55,43,1.0,point_in_polygon,mapped
+80,origin,Palsana,33,126,1.0,road_max_length_overlap,mapped
+80,destination,Rustampura,,NA,0.0,unresolved_location,unmatched
+81,origin,Parvat Patiya,,NA,0.0,outside_boundary,outside_boundary
+81,destination,Zampa Bazar,,NA,0.0,outside_boundary,outside_boundary
+82,origin,Magob,85,69,1.0,point_in_polygon,mapped
+82,destination,Palej,,NA,0.0,outside_boundary,outside_boundary
+83,origin,Chavaj,,NA,0.0,outside_boundary,outside_boundary
+83,destination,Sabarmati,,NA,0.0,outside_boundary,outside_boundary
+84,origin,Piplod,5002,89,0.5286,road_max_length_overlap,ambiguous
+84,origin,Piplod,5003,90,0.4714,road_max_length_overlap,ambiguous
+84,destination,Vapi,,NA,0.0,outside_boundary,outside_boundary
+85,origin,Jamnagar,,NA,0.0,outside_boundary,outside_boundary
+85,destination,Godhra,,NA,0.0,outside_boundary,outside_boundary
+86,origin,Vasai,,NA,0.0,outside_boundary,outside_boundary
+86,destination,Vishwamitri,,NA,0.0,outside_boundary,outside_boundary
+87,origin,Mini Bazar,103,11,1.0,road_max_length_overlap,mapped
+87,destination,Pandesara,,NA,0.0,unresolved_location,unmatched
+88,origin,Mahidharpura,,NA,0.0,unresolved_location,unmatched
+88,destination,Rajkot,,NA,0.0,outside_boundary,outside_boundary
+89,origin,Khadki,,NA,0.0,outside_boundary,outside_boundary
+89,destination,Jamnagar,,NA,0.0,outside_boundary,outside_boundary
+90,origin,Lonavala,,NA,0.0,outside_boundary,outside_boundary
+90,destination,Surendranagar,,NA,0.0,outside_boundary,outside_boundary
+91,origin,Bhiwandi,,NA,0.0,outside_boundary,outside_boundary
+91,destination,Kosad,118,62,1.0,point_in_polygon,ambiguous
+92,origin,Godhra,,NA,0.0,outside_boundary,outside_boundary
+92,destination,Sayan,,NA,0.0,outside_boundary,outside_boundary
+93,origin,Vadodara,,NA,0.0,outside_boundary,outside_boundary
+93,destination,Mahidharpura,,NA,0.0,unresolved_location,unmatched
+94,origin,Ujjain,,NA,0.0,outside_boundary,outside_boundary
+94,destination,Salabatpura,76,2,1.0,point_in_polygon,ambiguous
+95,origin,Nagda,,NA,0.0,outside_boundary,outside_boundary
+95,destination,Singanpor,68,30,1.0,road_max_length_overlap,mapped
+96,origin,Dewas,,NA,0.0,outside_boundary,outside_boundary
+96,destination,Bhagal,69,14,1.0,point_in_polygon,mapped
+97,origin,Mehsana,,NA,0.0,outside_boundary,outside_boundary
+97,destination,Nijanad Nagar,86,68,1.0,road_max_length_overlap,mapped
+98,origin,Abu Road,36,15,1.0,road_max_length_overlap,mapped
+98,destination,Vasai,,NA,0.0,outside_boundary,outside_boundary
+99,origin,Pindwara,,NA,0.0,outside_boundary,outside_boundary
+99,destination,Navsari,33,126,1.0,road_max_length_overlap,mapped
+100,origin,Rani,,NA,0.0,outside_boundary,outside_boundary
+100,destination,Jahangirpura,,NA,0.0,outside_boundary,outside_boundary
+101,origin,Luni,,NA,0.0,outside_boundary,outside_boundary
+101,destination,Luni,,NA,0.0,outside_boundary,outside_boundary
+102,origin,Falna,,NA,0.0,outside_boundary,outside_boundary
+102,destination,Marwar,,NA,0.0,outside_boundary,outside_boundary
+103,origin,Palanpur,34,59,1.0,point_in_polygon,ambiguous
+103,destination,Falna,,NA,0.0,outside_boundary,outside_boundary
+104,origin,Sayan,,NA,0.0,outside_boundary,outside_boundary
+104,destination,Abu Road,36,15,1.0,road_max_length_overlap,mapped
+105,origin,Kanpur,,NA,0.0,outside_boundary,outside_boundary
+105,destination,Sojat,,NA,0.0,outside_boundary,outside_boundary
+106,origin,Kota,,NA,0.0,outside_boundary,outside_boundary
+106,destination,Kalol,,NA,0.0,outside_boundary,outside_boundary
+107,origin,Bharatpur,,NA,0.0,outside_boundary,outside_boundary
+107,destination,Anand,,NA,0.0,outside_boundary,outside_boundary
+108,origin,Dabholi,68,30,0.5281,road_max_length_overlap,ambiguous
+108,origin,Dabholi,65,29,0.4719,road_max_length_overlap,ambiguous
+108,destination,Unjha,,NA,0.0,outside_boundary,outside_boundary
+109,origin,Kalyan,,NA,0.0,outside_boundary,outside_boundary
+109,destination,Mehsana,,NA,0.0,outside_boundary,outside_boundary
+110,origin,Pune,,NA,0.0,outside_boundary,outside_boundary
+110,destination,Pindwara,,NA,0.0,outside_boundary,outside_boundary
+111,origin,Satara,,NA,0.0,outside_boundary,outside_boundary
+111,destination,Rani,,NA,0.0,outside_boundary,outside_boundary
+112,origin,Karad,,NA,0.0,outside_boundary,outside_boundary
+112,destination,Beawar,,NA,0.0,outside_boundary,outside_boundary
+113,origin,Sangli,,NA,0.0,outside_boundary,outside_boundary
+113,destination,Piplaj,,NA,0.0,outside_boundary,outside_boundary
+114,origin,Londa,,NA,0.0,outside_boundary,outside_boundary
+114,destination,Kharwa,,NA,0.0,outside_boundary,outside_boundary
+115,origin,Haveri,,NA,0.0,outside_boundary,outside_boundary
+115,destination,Sardhana,,NA,0.0,outside_boundary,outside_boundary
+116,origin,Tiptur,,NA,0.0,outside_boundary,outside_boundary
+116,destination,Daurai,,NA,0.0,unresolved_location,unmatched
+117,origin,Pal,,NA,0.0,outside_boundary,outside_boundary
+117,destination,Ajmer,,NA,0.0,outside_boundary,outside_boundary
+118,origin,Jahangirpura,,NA,0.0,outside_boundary,outside_boundary
+118,destination,Lal Darwaja,,NA,0.0,outside_boundary,outside_boundary
+119,origin,Dadar,,NA,0.0,outside_boundary,outside_boundary
+119,destination,Nadiad,,NA,0.0,outside_boundary,outside_boundary
+120,origin,Amritsar,,NA,0.0,outside_boundary,outside_boundary
+120,destination,Visnagar,,NA,0.0,outside_boundary,outside_boundary
+121,origin,Beas,,NA,0.0,outside_boundary,outside_boundary
+121,destination,Adajan Gam,,NA,0.0,outside_boundary,outside_boundary
+122,origin,Jalandhar,,NA,0.0,outside_boundary,outside_boundary
+122,destination,Bilimora,,NA,0.0,outside_boundary,outside_boundary
+123,origin,Ludhiana,,NA,0.0,outside_boundary,outside_boundary
+123,destination,Dahanu Road,,NA,0.0,outside_boundary,outside_boundary
+124,origin,Ambala,,NA,0.0,outside_boundary,outside_boundary
+124,destination,Sanjan,,NA,0.0,outside_boundary,outside_boundary
+125,origin,Saharanpur,,NA,0.0,outside_boundary,outside_boundary
+125,destination,Palghar,,NA,0.0,outside_boundary,outside_boundary
+126,origin,Muzaffarnagar,,NA,0.0,outside_boundary,outside_boundary
+126,destination,Navapur,,NA,0.0,outside_boundary,outside_boundary
+127,origin,Sakoti,,NA,0.0,outside_boundary,outside_boundary
+127,destination,Amravati,,NA,0.0,outside_boundary,outside_boundary
+128,origin,Ghaziabad,,NA,0.0,outside_boundary,outside_boundary
+128,destination,Mumbai Central,54,44,1.0,road_max_length_overlap,ambiguous
+129,origin,H. Nizamuddin,,NA,0.0,outside_boundary,outside_boundary
+129,destination,Pardi,,NA,0.0,outside_boundary,outside_boundary
+130,origin,Faridabad,,NA,0.0,outside_boundary,outside_boundary
+130,destination,Boisar,,NA,0.0,outside_boundary,outside_boundary
+131,origin,Mathura,,NA,0.0,outside_boundary,outside_boundary
+131,destination,Virar,,NA,0.0,outside_boundary,outside_boundary
+132,origin,Bayana,,NA,0.0,outside_boundary,outside_boundary
+132,destination,Kalyan,,NA,0.0,outside_boundary,outside_boundary
+133,origin,Hindaun,,NA,0.0,outside_boundary,outside_boundary
+133,destination,Pune,,NA,0.0,outside_boundary,outside_boundary
+134,origin,Mahaveer Ji,,NA,0.0,outside_boundary,outside_boundary
+134,destination,Kalaburagi,,NA,0.0,outside_boundary,outside_boundary
+135,origin,Shamgarh,,NA,0.0,outside_boundary,outside_boundary
+135,destination,Kadapa,,NA,0.0,outside_boundary,outside_boundary
+136,origin,Dahod,,NA,0.0,outside_boundary,outside_boundary
+136,destination,Raichur,,NA,0.0,outside_boundary,outside_boundary
+137,origin,Ramganj Mandi,,NA,0.0,outside_boundary,outside_boundary
+137,destination,Guntakal,,NA,0.0,outside_boundary,outside_boundary
+138,origin,Sawai Madhopur,,NA,0.0,outside_boundary,outside_boundary
+138,destination,Renigunta,,NA,0.0,outside_boundary,outside_boundary
+139,origin,Palanpur Gam,,NA,0.0,outside_boundary,outside_boundary
+139,destination,Vasai Road,,NA,0.0,outside_boundary,outside_boundary
+140,origin,Navagam,,NA,0.0,outside_boundary,outside_boundary
+140,destination,Katpadi,,NA,0.0,outside_boundary,outside_boundary
+141,origin,Ashapuri Society (Udhna),,NA,0.0,outside_boundary,outside_boundary
+141,destination,Bhiwandi Road,,NA,0.0,outside_boundary,outside_boundary
+142,origin,Suman Mandir Society (Mota Varachha),,NA,0.0,outside_boundary,outside_boundary
+142,destination,Lonavala,,NA,0.0,outside_boundary,outside_boundary
+143,origin,Mota Varachha,,NA,0.0,outside_boundary,outside_boundary
+143,destination,Daund,,NA,0.0,outside_boundary,outside_boundary
+144,origin,Yogi Chowk,49,45,1.0,point_in_polygon,ambiguous
+144,destination,Katra,,NA,0.0,outside_boundary,outside_boundary
+145,origin,Bhestan,55,43,1.0,point_in_polygon,mapped
+145,destination,Maninagar,,NA,0.0,outside_boundary,outside_boundary
+146,origin,Railway Colony,,NA,0.0,outside_boundary,outside_boundary
+146,destination,Belgium Tower,,NA,0.0,outside_boundary,outside_boundary
+147,origin,Mora Bhagal,,NA,0.0,outside_boundary,outside_boundary
+147,destination,Majura Gate,,NA,0.0,outside_boundary,outside_boundary
+148,origin,Maroli,,NA,0.0,outside_boundary,outside_boundary
+148,destination,Gorakhpur,,NA,0.0,outside_boundary,outside_boundary
+149,origin,Vedchha,,NA,0.0,outside_boundary,outside_boundary
+149,destination,Chennai,,NA,0.0,outside_boundary,outside_boundary
+150,origin,Karadva,,NA,0.0,unresolved_location,unmatched
+150,destination,Coimbatore,,NA,0.0,outside_boundary,outside_boundary
+151,origin,Gholvad,,NA,0.0,outside_boundary,outside_boundary
+151,destination,Sangli,,NA,0.0,outside_boundary,outside_boundary
+152,origin,Virar,,NA,0.0,outside_boundary,outside_boundary
+152,destination,Ved,,NA,0.0,outside_boundary,outside_boundary
+153,origin,Mora,,NA,0.0,outside_boundary,outside_boundary
+153,destination,Majura,73,22,1.0,point_in_polygon,mapped
+154,origin,S.M.C.,,NA,0.0,unresolved_location,unmatched
+154,destination,Sarthana,91,66,1.0,point_in_polygon,mapped
+155,origin,Kharwar Nagar,,NA,0.0,outside_boundary,outside_boundary
+155,destination,Karjan,,NA,0.0,outside_boundary,outside_boundary
+156,origin,Khatodara,,NA,0.0,unresolved_location,unmatched
+156,destination,Bengaluru,,NA,0.0,outside_boundary,outside_boundary
+157,origin,Gotalawadi,68,30,0.7316,road_max_length_overlap,ambiguous
+157,origin,Gotalawadi,97,10,0.1549,road_max_length_overlap,ambiguous
+157,origin,Gotalawadi,96,7,0.1135,road_max_length_overlap,ambiguous
+157,destination,Andheri,,NA,0.0,outside_boundary,outside_boundary
+158,origin,Gajera,92,31,1.0,point_in_polygon,mapped
+158,destination,Kharagpur,,NA,0.0,outside_boundary,outside_boundary
+159,origin,Punagam,,NA,0.0,unresolved_location,unmatched
+159,destination,Variav,,NA,0.0,unresolved_location,unmatched
+160,origin,S.M.C,,NA,0.0,unresolved_location,unmatched
+160,destination,Palanpur (Banaskantha),34,59,1.0,point_in_polygon,ambiguous
+161,origin,Tiruchirappalli,,NA,0.0,outside_boundary,outside_boundary
+161,destination,Hirabag,92,31,1.0,point_in_polygon,mapped
+162,origin,Akhand Anand Society (Pal),36,15,1.0,road_max_length_overlap,mapped
+162,destination,Mota Varachha,,NA,0.0,outside_boundary,outside_boundary
+163,origin,Athwa,,NA,0.0,outside_boundary,outside_boundary
+163,destination,Un Patiya,85,69,1.0,road_max_length_overlap,mapped
+164,origin,Amba Talavadi,,NA,0.0,outside_boundary,outside_boundary
+164,destination,Mora Bhagal,,NA,0.0,outside_boundary,outside_boundary
+165,origin,Belgium Tower,,NA,0.0,outside_boundary,outside_boundary
+165,destination,Alkapuri,70,19,1.0,locality_max_area_overlap,mapped
+166,origin,Adajan Patiya,34,59,1.0,point_in_polygon,ambiguous
+166,destination,Udaipur,,NA,0.0,outside_boundary,outside_boundary
+167,origin,Sarthana,91,66,1.0,point_in_polygon,mapped
+167,destination,Puri,68,30,1.0,road_max_length_overlap,mapped
+168,origin,Simada,,NA,0.0,outside_boundary,outside_boundary
+168,destination,Dahod,,NA,0.0,outside_boundary,outside_boundary
+169,origin,S.V.N.I.T.,,NA,0.0,unresolved_location,unmatched
+169,destination,Kanpur,,NA,0.0,outside_boundary,outside_boundary
+170,origin,Anand Mahal,,NA,0.0,outside_boundary,outside_boundary
+170,destination,Dadar,,NA,0.0,outside_boundary,outside_boundary
+171,origin,Solapur,,NA,0.0,outside_boundary,outside_boundary
+171,destination,Magob,85,69,1.0,point_in_polygon,mapped
+172,origin,Bhata,,NA,0.0,outside_boundary,outside_boundary
+172,destination,Ring Road,80,38,1.0,road_max_length_overlap,ambiguous
+173,origin,Alkapuri,70,19,1.0,locality_max_area_overlap,mapped
+173,destination,Textile Market,,NA,0.0,outside_boundary,outside_boundary
+174,origin,Magdalla,37,96,1.0,point_in_polygon,mapped
+174,destination,Miyagam,,NA,0.0,outside_boundary,outside_boundary
+175,origin,Kim,,NA,0.0,outside_boundary,outside_boundary
+175,destination,Pali,,NA,0.0,outside_boundary,outside_boundary
+176,origin,Delhi,,NA,0.0,outside_boundary,outside_boundary
+176,destination,Sumul Dairy,70,19,0.5791,road_max_length_overlap,ambiguous
+176,destination,Sumul Dairy,63,17,0.4209,road_max_length_overlap,ambiguous
+177,origin,Navsari Bazar,,NA,0.0,outside_boundary,outside_boundary
+177,destination,Gurgaon,,NA,0.0,outside_boundary,outside_boundary
+178,origin,Saroli,23,123,1.0,point_in_polygon,mapped
+178,destination,Bharthana,118,62,1.0,point_in_polygon,mapped
+179,origin,Itola,,NA,0.0,outside_boundary,outside_boundary
+179,destination,Panoli,,NA,0.0,outside_boundary,outside_boundary
+180,origin,Lucknow,,NA,0.0,outside_boundary,outside_boundary
+180,destination,Saroli,23,123,1.0,point_in_polygon,mapped
+181,origin,Porbandar,,NA,0.0,outside_boundary,outside_boundary
+181,destination,Bhilad,,NA,0.0,outside_boundary,outside_boundary
+182,origin,Anand,,NA,0.0,outside_boundary,outside_boundary
+182,destination,Althan,5101,49,1.0,point_in_polygon,mapped
+183,origin,Gajera Circle,52,46,0.8087,road_max_length_overlap,ambiguous
+183,origin,Gajera Circle,73,22,0.1913,road_max_length_overlap,ambiguous
+183,destination,Amalsad,,NA,0.0,outside_boundary,outside_boundary
+184,origin,Bhusaval,,NA,0.0,outside_boundary,outside_boundary
+184,destination,Punagam,,NA,0.0,unresolved_location,unmatched
+185,origin,Pal Gam,34,59,1.0,locality_max_area_overlap,mapped
+185,destination,Nandurbar,,NA,0.0,outside_boundary,outside_boundary
+186,origin,Ajmer,,NA,0.0,outside_boundary,outside_boundary
+186,destination,Miyagam Karjan,,NA,0.0,outside_boundary,outside_boundary
+187,origin,Gandhidham,,NA,0.0,outside_boundary,outside_boundary
+187,destination,H. Nizamuddin,,NA,0.0,outside_boundary,outside_boundary
+188,origin,Lal Darwaja,,NA,0.0,outside_boundary,outside_boundary
+188,destination,Mini Bazar,103,11,1.0,road_max_length_overlap,mapped
+189,origin,Singanpor,68,30,1.0,road_max_length_overlap,mapped
+189,destination,Udvada,,NA,0.0,outside_boundary,outside_boundary
+190,origin,Ring Road,80,38,1.0,road_max_length_overlap,ambiguous
+190,destination,Mahuva,,NA,0.0,outside_boundary,outside_boundary
+191,origin,Bhawani,,NA,0.0,outside_boundary,outside_boundary
+191,destination,Godadara,108,71,1.0,point_in_polygon,mapped
+192,origin,Boisar,,NA,0.0,outside_boundary,outside_boundary
+192,destination,Vip Road,,NA,0.0,outside_boundary,outside_boundary
+193,origin,Ved Road,,NA,0.0,unresolved_location,unmatched
+193,destination,Sahara Darwaja,,NA,0.0,outside_boundary,outside_boundary
+194,origin,Variav,,NA,0.0,unresolved_location,unmatched
+194,destination,Botad,,NA,0.0,outside_boundary,outside_boundary
+195,origin,Anand Mahal Road,34,59,1.0,road_max_length_overlap,mapped
+195,destination,Mathura,,NA,0.0,outside_boundary,outside_boundary
+196,origin,Parle Point,75,21,0.5104,road_max_length_overlap,ambiguous
+196,origin,Parle Point,7201,50,0.4896,road_max_length_overlap,ambiguous
+196,destination,Songadh,,NA,0.0,outside_boundary,outside_boundary
+197,origin,Honey Park Road,,NA,0.0,outside_boundary,outside_boundary
+197,destination,Kapodra,89,32,1.0,point_in_polygon,mapped
+198,origin,Un Patiya,85,69,1.0,road_max_length_overlap,mapped
+198,destination,Sawai Madhopur,,NA,0.0,outside_boundary,outside_boundary
+199,origin,Belgium Square,,NA,0.0,outside_boundary,outside_boundary
+199,destination,Diu,,NA,0.0,outside_boundary,outside_boundary
+200,origin,Athwa Gate,7201,50,1.0,point_in_polygon,mapped
+200,destination,Mundra,,NA,0.0,outside_boundary,outside_boundary
+201,origin,Vip Utran,,NA,0.0,outside_boundary,outside_boundary
+201,destination,Kerala,,NA,0.0,outside_boundary,outside_boundary
+202,origin,Palanpur Patiya,34,59,1.0,point_in_polygon,ambiguous
+202,destination,Goa,,NA,0.0,outside_boundary,outside_boundary
+203,origin,Majura Gate,,NA,0.0,outside_boundary,outside_boundary
+203,destination,Railway Station (Surat),,NA,0.0,outside_boundary,outside_boundary
+204,origin,Fatehgarh,,NA,0.0,outside_boundary,outside_boundary
+204,destination,Surat Airport,,NA,0.0,outside_boundary,outside_boundary
+205,origin,Sahara Darwaja,,NA,0.0,outside_boundary,outside_boundary
+205,destination,Bangalore,,NA,0.0,outside_boundary,outside_boundary
+206,origin,Miyagam Karjan,,NA,0.0,outside_boundary,outside_boundary
+206,destination,Hyderabad,,NA,0.0,outside_boundary,outside_boundary
+207,origin,Limbayat,110,72,1.0,point_in_polygon,ambiguous
+207,destination,Sarthana (Jagatnaka),91,66,1.0,point_in_polygon,mapped
+208,origin,Botad,,NA,0.0,outside_boundary,outside_boundary
+208,destination,Palanpur,34,59,1.0,point_in_polygon,ambiguous
+209,origin,Bhilad,,NA,0.0,outside_boundary,outside_boundary
+209,destination,Umarwada,,NA,0.0,unresolved_location,unmatched
+210,origin,Amalsad,,NA,0.0,outside_boundary,outside_boundary
+210,destination,Velanja,,NA,0.0,unresolved_location,unmatched
+211,origin,Nadiad,,NA,0.0,outside_boundary,outside_boundary
+211,destination,Dubai,,NA,0.0,outside_boundary,outside_boundary
+212,origin,Udvada,,NA,0.0,outside_boundary,outside_boundary
+212,destination,Bardoli,,NA,0.0,outside_boundary,outside_boundary
+213,origin,New Delhi,,NA,0.0,outside_boundary,outside_boundary
+213,destination,Kolkata,,NA,0.0,outside_boundary,outside_boundary
+214,origin,Althan,5101,49,1.0,point_in_polygon,mapped
+214,destination,Olpad,,NA,0.0,outside_boundary,outside_boundary
+215,origin,Mahuva,,NA,0.0,outside_boundary,outside_boundary
+215,destination,Saniya Hemad,,NA,0.0,outside_boundary,outside_boundary
+216,origin,Navapur,,NA,0.0,outside_boundary,outside_boundary
+216,destination,Umra,,NA,0.0,outside_boundary,outside_boundary
+217,origin,Ekta Nagar,,NA,0.0,outside_boundary,outside_boundary
+217,destination,VR Mall,,NA,0.0,outside_boundary,outside_boundary
+218,origin,Bhavnagar,,NA,0.0,outside_boundary,outside_boundary
+218,destination,Masma,,NA,0.0,outside_boundary,outside_boundary
+219,origin,Sanjan,,NA,0.0,outside_boundary,outside_boundary
+219,destination,Un,5001,88,1.0,road_max_length_overlap,ambiguous
+220,origin,Vasai Road,,NA,0.0,outside_boundary,outside_boundary
+220,destination,Bhatgam,,NA,0.0,outside_boundary,outside_boundary
+221,origin,Madhi,,NA,0.0,outside_boundary,outside_boundary
+221,destination,Archana Nagar,,NA,0.0,outside_boundary,outside_boundary
+222,origin,Vyara,,NA,0.0,outside_boundary,outside_boundary
+222,destination,City Light Tower,,NA,0.0,outside_boundary,outside_boundary
+223,origin,Vip Road,,NA,0.0,outside_boundary,outside_boundary
+223,destination,Parle Point,75,21,0.5104,road_max_length_overlap,ambiguous
+223,destination,Parle Point,7201,50,0.4896,road_max_length_overlap,ambiguous
+224,origin,Nandurbar,,NA,0.0,outside_boundary,outside_boundary
+224,destination,Maroli,,NA,0.0,outside_boundary,outside_boundary
+225,origin,Railway Station (Surat),,NA,0.0,outside_boundary,outside_boundary
+225,destination,Minaxi Wadi,,NA,0.0,outside_boundary,outside_boundary
+226,origin,Sahara Darwaja (Textile Market),98,6,0.912,road_max_length_overlap,ambiguous
+226,origin,Sahara Darwaja (Textile Market),84,35,0.056,road_max_length_overlap,ambiguous
+226,origin,Sahara Darwaja (Textile Market),100,4,0.0319,road_max_length_overlap,ambiguous
+226,destination,Mota Ved,68,30,1.0,road_max_length_overlap,ambiguous
+227,origin,Ankleshwar Temple,,NA,0.0,outside_boundary,outside_boundary
+227,destination,Gaviyar,,NA,0.0,unresolved_location,unmatched
+228,origin,Diu,,NA,0.0,outside_boundary,outside_boundary
+228,destination,Pasodara,,NA,0.0,unresolved_location,unmatched
+229,origin,Hazira Port,,NA,0.0,outside_boundary,outside_boundary
+229,destination,Delad,,NA,0.0,outside_boundary,outside_boundary
+230,origin,"Parvatgam, Surat",,NA,0.0,unresolved_location,unmatched
+230,destination,Rampura,,NA,0.0,outside_boundary,outside_boundary
+231,origin,Athwa Lines,7201,50,1.0,point_in_polygon,mapped
+231,destination,Barauli,,NA,0.0,outside_boundary,outside_boundary
+232,origin,Goa,,NA,0.0,outside_boundary,outside_boundary
+232,destination,Bhatar,51,48,0.999,road_max_length_overlap,ambiguous
+232,destination,Bhatar,52,46,0.001,road_max_length_overlap,ambiguous
+233,origin,Kolkata,,NA,0.0,outside_boundary,outside_boundary
+233,destination,Uma Bhavan (Bhatar),88,25,0.8152,road_max_length_overlap,ambiguous
+233,destination,Uma Bhavan (Bhatar),76,2,0.1848,road_max_length_overlap,ambiguous
+234,origin,Bangalore,,NA,0.0,outside_boundary,outside_boundary
+234,destination,Dumas Road,,NA,0.0,outside_boundary,outside_boundary
+235,origin,Hyderabad,,NA,0.0,outside_boundary,outside_boundary
+235,destination,Ghod Dod Road,,NA,0.0,outside_boundary,outside_boundary
+236,origin,Le Meridien Hotel,,NA,0.0,outside_boundary,outside_boundary
+236,destination,Rander Road,,NA,0.0,outside_boundary,outside_boundary
+237,origin,Marina Port,4701,80,1.0,point_in_polygon,mapped
+237,destination,Pal Gam,34,59,1.0,locality_max_area_overlap,mapped
+238,origin,Ramnagar,,NA,0.0,outside_boundary,outside_boundary
+238,destination,Athwa Lines,7201,50,1.0,point_in_polygon,mapped
+239,origin,Matawadi,,NA,0.0,unresolved_location,unmatched
+239,destination,Mandvi (Surat),7201,50,1.0,point_in_polygon,mapped
+240,origin,Ring Road (Adajan),,NA,0.0,unresolved_location,unmatched
+240,destination,Chikhli,,NA,0.0,outside_boundary,outside_boundary
+241,origin,Hazira (AM/NS),32,75,1.0,road_max_length_overlap,mapped
+241,destination,VIP Road (Vesu),,NA,0.0,outside_boundary,outside_boundary
+242,origin,Un,5001,88,1.0,road_max_length_overlap,ambiguous
+242,destination,Citylight Road,,NA,0.0,outside_boundary,outside_boundary
+243,origin,Ganeshpura (Amroli),62,63,1.0,point_in_polygon,mapped
+243,destination,Hansot,,NA,0.0,outside_boundary,outside_boundary
+244,origin,Dumas Gam,,NA,0.0,outside_boundary,outside_boundary
+244,destination,Gandevi,,NA,0.0,outside_boundary,outside_boundary
+245,origin,Bhagal,69,14,1.0,point_in_polygon,mapped
+245,destination,Vish nagar,,NA,0.0,outside_boundary,outside_boundary
+246,origin,Umra,,NA,0.0,outside_boundary,outside_boundary
+246,destination,Mandvi,,NA,0.0,outside_boundary,outside_boundary
+247,origin,Bhesan,24,103,1.0,point_in_polygon,mapped
+247,destination,Dewas,,NA,0.0,outside_boundary,outside_boundary
+248,origin,Vallabh Patiya,118,62,0.6679,road_max_length_overlap,ambiguous
+248,origin,Vallabh Patiya,17,110,0.2291,road_max_length_overlap,ambiguous
+248,origin,Vallabh Patiya,60,65,0.103,road_max_length_overlap,ambiguous
+248,destination,Dahej,,NA,0.0,outside_boundary,outside_boundary
+249,origin,Rustampura,,NA,0.0,unresolved_location,unmatched
+249,destination,Dhule,,NA,0.0,outside_boundary,outside_boundary
+250,origin,Jolva,,NA,0.0,unresolved_location,unmatched
+250,destination,Kim,,NA,0.0,outside_boundary,outside_boundary
+251,origin,Dihen,,NA,0.0,unresolved_location,unmatched
+251,destination,Salangpur,,NA,0.0,outside_boundary,outside_boundary
+252,origin,Haripura,,NA,0.0,outside_boundary,outside_boundary
+252,destination,Harinagar,,NA,0.0,outside_boundary,outside_boundary
+253,origin,Abhwa,,NA,0.0,outside_boundary,outside_boundary
+253,destination,Kheda,,NA,0.0,outside_boundary,outside_boundary
+254,origin,Bhatar,51,48,0.999,road_max_length_overlap,ambiguous
+254,origin,Bhatar,52,46,0.001,road_max_length_overlap,ambiguous
+254,destination,Udhna Darwaja,,NA,0.0,outside_boundary,outside_boundary
+255,origin,Segva,,NA,0.0,unresolved_location,unmatched
+255,destination,Variyali Bazar,,NA,0.0,outside_boundary,outside_boundary
+256,origin,New Katargam,96,7,1.0,point_in_polygon,ambiguous
+256,destination,sambha ji Nagar,,NA,0.0,outside_boundary,outside_boundary
+257,origin,Sosyo Circle,,NA,0.0,outside_boundary,outside_boundary
+257,destination,Amrut Nagar,,NA,0.0,outside_boundary,outside_boundary
+258,origin,Dubai,,NA,0.0,outside_boundary,outside_boundary
+258,destination,Umargam,,NA,0.0,outside_boundary,outside_boundary
+259,origin,Bhimrad,49,45,1.0,point_in_polygon,mapped
+259,destination,Gandhinagar,,NA,0.0,outside_boundary,outside_boundary
+260,origin,Dumas Road,,NA,0.0,outside_boundary,outside_boundary
+260,destination,Manish Market,,NA,0.0,outside_boundary,outside_boundary
+261,origin,Singapure,,NA,0.0,unresolved_location,unmatched
+261,destination,"Baroda Prestige, Varachha",24,103,1.0,road_max_length_overlap,mapped
+262,origin,Rampura Police Line,,NA,0.0,outside_boundary,outside_boundary
+262,destination,Vishnagar,,NA,0.0,outside_boundary,outside_boundary
+263,origin,Svnit,,NA,0.0,unresolved_location,unmatched
+263,destination,Bhavnagar,,NA,0.0,outside_boundary,outside_boundary
+264,origin,Nagina Wadi,,NA,0.0,outside_boundary,outside_boundary
+264,destination,Kevadia,,NA,0.0,outside_boundary,outside_boundary
+265,origin,Nana Varachha,,NA,0.0,outside_boundary,outside_boundary
+265,destination,"Maruti Chowk, Hirabaugh",,NA,0.0,outside_boundary,outside_boundary
+266,origin,Rampura,,NA,0.0,outside_boundary,outside_boundary
+266,destination,Simada,,NA,0.0,outside_boundary,outside_boundary
+267,origin,"Milan Point, Althan",7201,50,1.0,road_max_length_overlap,mapped
+267,destination,Dharampur,,NA,0.0,outside_boundary,outside_boundary
+268,origin,Ram Chowk,,NA,0.0,unresolved_location,unmatched
+268,destination,Pavagadh,,NA,0.0,outside_boundary,outside_boundary
+269,origin,Variyali Bazar,,NA,0.0,outside_boundary,outside_boundary
+269,destination,Gangadhara,,NA,0.0,outside_boundary,outside_boundary
+270,origin,Aloopuri,,NA,0.0,unresolved_location,unmatched
+270,destination,"Umra Gam, Athwa",,NA,0.0,outside_boundary,outside_boundary
+271,origin,"Maruti Chowk, Hirabaugh",,NA,0.0,outside_boundary,outside_boundary
+271,destination,Jagadia,,NA,0.0,unresolved_location,unmatched
+272,origin,Ambaji,,NA,0.0,outside_boundary,outside_boundary
+272,destination,Daman,,NA,0.0,outside_boundary,outside_boundary
+273,origin,Pardi,,NA,0.0,outside_boundary,outside_boundary
+273,destination,Borsad,,NA,0.0,outside_boundary,outside_boundary
+274,origin,A.K. Road,79,1,1.0,road_max_length_overlap,ambiguous
+274,destination,Lk Ved Road,79,1,1.0,road_max_length_overlap,ambiguous
+275,origin,Navi Ved,68,30,1.0,road_max_length_overlap,ambiguous
+275,destination,Talaja,,NA,0.0,outside_boundary,outside_boundary
+276,origin,VNSGU (University),,NA,0.0,outside_boundary,outside_boundary
+276,destination,Himmatnagar,,NA,0.0,outside_boundary,outside_boundary
+277,origin,Ganeshpura,,NA,0.0,outside_boundary,outside_boundary
+277,destination,"Laxman Nagar, Varachha",,NA,0.0,outside_boundary,outside_boundary
+278,origin,Surat Diamond Bourse,,NA,0.0,outside_boundary,outside_boundary
+278,destination,Unai,,NA,0.0,outside_boundary,outside_boundary
+279,origin,Kim Chokdi,,NA,0.0,outside_boundary,outside_boundary
+279,destination,Aurangabad,,NA,0.0,outside_boundary,outside_boundary
+280,origin,Modasa,,NA,0.0,outside_boundary,outside_boundary
+280,destination,Dabholi Circle,,NA,0.0,outside_boundary,outside_boundary
+281,origin,Rajkot,,NA,0.0,outside_boundary,outside_boundary
+281,destination,Silvassa,,NA,0.0,outside_boundary,outside_boundary
+282,origin,Bhuj,,NA,0.0,outside_boundary,outside_boundary
+282,destination,Ambaji,,NA,0.0,outside_boundary,outside_boundary
+283,origin,Manish Market,,NA,0.0,outside_boundary,outside_boundary
+283,destination,"Tirupati Nagar, Unn",,NA,0.0,outside_boundary,outside_boundary
+284,origin,Maan Darwaja,80,38,1.0,road_max_length_overlap,mapped
+284,destination,Vishnagar palanpur,114,55,0.7274,road_max_length_overlap,ambiguous
+284,destination,Vishnagar palanpur,69,14,0.2726,road_max_length_overlap,ambiguous
+285,origin,"Tribhuvan Nagar, Singanpor",,NA,0.0,outside_boundary,outside_boundary
+285,destination,Patan,,NA,0.0,outside_boundary,outside_boundary
+286,origin,Civil Hospital,,NA,0.0,outside_boundary,outside_boundary
+286,destination,Khambhat,,NA,0.0,outside_boundary,outside_boundary
+287,origin,Dharam Nagar,,NA,0.0,outside_boundary,outside_boundary
+287,destination,Ved Road,,NA,0.0,unresolved_location,unmatched
+288,origin,Dakor,,NA,0.0,outside_boundary,outside_boundary
+288,destination,"Sai Ashish Society, Narotam Nagar",,NA,0.0,outside_boundary,outside_boundary
+289,origin,Santrampur,,NA,0.0,outside_boundary,outside_boundary
+289,destination,Rajpipla,,NA,0.0,outside_boundary,outside_boundary
+290,origin,Anjani Heights Rd,,NA,0.0,outside_boundary,outside_boundary
+290,destination,Nagina Wadi,,NA,0.0,outside_boundary,outside_boundary
+291,origin,Kathor,,NA,0.0,outside_boundary,outside_boundary
+291,destination,Bagdana,,NA,0.0,unresolved_location,unmatched
+292,origin,Chauta Bazar,103,11,1.0,road_max_length_overlap,ambiguous
+292,destination,Maan Darwaja,80,38,1.0,road_max_length_overlap,mapped
+293,origin,Majura,73,22,1.0,point_in_polygon,mapped
+293,destination,Anjana,78,23,1.0,road_max_length_overlap,mapped
+294,origin,Pandol,,NA,0.0,outside_boundary,outside_boundary
+294,destination,Anjani Heights Rd,,NA,0.0,outside_boundary,outside_boundary
+295,origin,Valod,,NA,0.0,outside_boundary,outside_boundary
+295,destination,"Krishna Nagar, Singanpor",,NA,0.0,outside_boundary,outside_boundary
+296,origin,Narottam Nagar,,NA,0.0,outside_boundary,outside_boundary
+296,destination,Modasa,,NA,0.0,outside_boundary,outside_boundary
+297,origin,Gujarat Gas Circle,,NA,0.0,outside_boundary,outside_boundary
+297,destination,Dwarka,107,40,1.0,point_in_polygon,mapped
+298,origin,L.P. Savani Circle,34,59,1.0,road_max_length_overlap,mapped
+298,destination,Kodiyar Nagar,,NA,0.0,unresolved_location,unmatched
+299,origin,"Sai Ashish Society, Narotam Nagar",,NA,0.0,outside_boundary,outside_boundary
+299,destination,Amreli,,NA,0.0,outside_boundary,outside_boundary
+300,origin,Mandvi,,NA,0.0,outside_boundary,outside_boundary
+300,destination,Sagrampura,79,1,1.0,point_in_polygon,mapped
+301,origin,Kodiyar Nagar,,NA,0.0,unresolved_location,unmatched
+301,destination,Sardar Nagar,,NA,0.0,unresolved_location,unmatched
+302,origin,"Umra Gam, Athwa",,NA,0.0,outside_boundary,outside_boundary
+302,destination,Junagadh,,NA,0.0,outside_boundary,outside_boundary
+303,origin,Talaja,,NA,0.0,outside_boundary,outside_boundary
+303,destination,Gondal,,NA,0.0,outside_boundary,outside_boundary
+304,origin,Rajpipla,,NA,0.0,outside_boundary,outside_boundary
+304,destination,Morbi,,NA,0.0,outside_boundary,outside_boundary
+305,origin,Gandhi Chowk,60,65,1.0,locality_max_area_overlap,mapped
+305,destination,Chhota Udepur,,NA,0.0,outside_boundary,outside_boundary
+306,origin,Maharana Pratap Chowk,,NA,0.0,outside_boundary,outside_boundary
+306,destination,Devmogra,,NA,0.0,outside_boundary,outside_boundary
+307,origin,Pandesara Gidc,,NA,0.0,outside_boundary,outside_boundary
+307,destination,Kim Chokdi,,NA,0.0,outside_boundary,outside_boundary
+308,origin,Amreli,,NA,0.0,outside_boundary,outside_boundary
+308,destination,Narottam Nagar,,NA,0.0,outside_boundary,outside_boundary
+309,origin,"Shringar Society, Athwa",7202,51,1.0,road_max_length_overlap,ambiguous
+309,destination,Pandol,,NA,0.0,outside_boundary,outside_boundary
+310,origin,Lk Ved Road,79,1,1.0,road_max_length_overlap,ambiguous
+310,destination,Moti Ved,96,7,1.0,road_max_length_overlap,mapped
+311,origin,Saniya Hemad,,NA,0.0,outside_boundary,outside_boundary
+311,destination,Udaiour,,NA,0.0,unresolved_location,unmatched
+312,origin,"Kalyan Nagar, Punagam",,NA,0.0,outside_boundary,outside_boundary
+312,destination,Santrampur,,NA,0.0,outside_boundary,outside_boundary
+313,origin,Adajan Gam,,NA,0.0,outside_boundary,outside_boundary
+313,destination,Yamuna Nagar,,NA,0.0,outside_boundary,outside_boundary
+314,origin,Zankhvav,,NA,0.0,outside_boundary,outside_boundary
+314,destination,Amban Nagar,,NA,0.0,outside_boundary,outside_boundary
+315,origin,Udhna Darwaja,,NA,0.0,outside_boundary,outside_boundary
+315,destination,Amba ji Nagar,,NA,0.0,outside_boundary,outside_boundary
+316,origin,Vadod,,NA,0.0,outside_boundary,outside_boundary
+316,destination,Somnath,,NA,0.0,outside_boundary,outside_boundary
+317,origin,Narmada,,NA,0.0,outside_boundary,outside_boundary
+317,destination,Siddhpur,,NA,0.0,outside_boundary,outside_boundary
+318,origin,Chhaprabhatha,62,63,1.0,point_in_polygon,mapped
+318,destination,Rani Talav,,NA,0.0,outside_boundary,outside_boundary
+319,origin,Surendranagar,,NA,0.0,outside_boundary,outside_boundary
+319,destination,Mansa,,NA,0.0,outside_boundary,outside_boundary
+320,origin,Budiya,,NA,0.0,unresolved_location,unmatched
+320,destination,Kargil Chowk,,NA,0.0,outside_boundary,outside_boundary
+321,origin,Chikhli,,NA,0.0,outside_boundary,outside_boundary
+321,destination,Ahva,,NA,0.0,outside_boundary,outside_boundary
+322,origin,Shirdi,,NA,0.0,outside_boundary,outside_boundary
+322,destination,Rampura Police Line,,NA,0.0,outside_boundary,outside_boundary
+323,origin,Amrut Nagar,,NA,0.0,outside_boundary,outside_boundary
+323,destination,Palsana,33,126,1.0,road_max_length_overlap,mapped
+324,origin,"Narayan Nagar, Katargam",,NA,0.0,outside_boundary,outside_boundary
+324,destination,Ganeshpura,,NA,0.0,outside_boundary,outside_boundary
+325,origin,Somnath,,NA,0.0,outside_boundary,outside_boundary
+325,destination,Dandi,69,14,0.8661,road_max_length_overlap,ambiguous
+325,destination,Dandi,117,60,0.1339,road_max_length_overlap,ambiguous
+326,origin,Diamond City,,NA,0.0,outside_boundary,outside_boundary
+326,destination,Valod,,NA,0.0,outside_boundary,outside_boundary
+327,origin,Bhatar Char Rasta,76,2,1.0,road_max_length_overlap,mapped
+327,destination,Dakor,,NA,0.0,outside_boundary,outside_boundary
+328,origin,"New City Light, Althan",,NA,0.0,outside_boundary,outside_boundary
+328,destination,Palanpur Patiya,34,59,1.0,point_in_polygon,ambiguous
+329,origin,Kargil Chowk,,NA,0.0,outside_boundary,outside_boundary
+329,destination,"Kamadh Infotech, Katargam",,NA,0.0,outside_boundary,outside_boundary
+330,origin,Abrama,91,66,1.0,road_max_length_overlap,mapped
+330,destination,VNSGU (University),,NA,0.0,outside_boundary,outside_boundary
+331,origin,Khajod,,NA,0.0,unresolved_location,unmatched
+331,destination,Petlad,,NA,0.0,outside_boundary,outside_boundary
+332,origin,Sagrampura,79,1,1.0,point_in_polygon,mapped
+332,destination,Honey Park Road,,NA,0.0,outside_boundary,outside_boundary
+333,origin,Dharampur,,NA,0.0,outside_boundary,outside_boundary
+333,destination,Chauta Bazar,103,11,1.0,road_max_length_overlap,ambiguous
+334,origin,Himmatnagar,,NA,0.0,outside_boundary,outside_boundary
+334,destination,Radanpur,,NA,0.0,unresolved_location,unmatched
+335,origin,Dastan,,NA,0.0,outside_boundary,outside_boundary
+335,destination,Jolva,,NA,0.0,unresolved_location,unmatched
+336,origin,Anjana,78,23,1.0,road_max_length_overlap,mapped
+336,destination,Tadkeshwar,,NA,0.0,unresolved_location,unmatched
+337,origin,Morbi,,NA,0.0,outside_boundary,outside_boundary
+337,destination,Bhata,,NA,0.0,outside_boundary,outside_boundary
+338,origin,Dwarka,107,40,1.0,point_in_polygon,mapped
+338,destination,Bhatena,,NA,0.0,unresolved_location,unmatched
+339,origin,Pavagadh,,NA,0.0,outside_boundary,outside_boundary
+339,destination,Narmada,,NA,0.0,outside_boundary,outside_boundary
+340,origin,Daman,,NA,0.0,outside_boundary,outside_boundary
+340,destination,Deesa,,NA,0.0,outside_boundary,outside_boundary
+341,origin,Millennium Market,,NA,0.0,outside_boundary,outside_boundary
+341,destination,Gir,,NA,0.0,outside_boundary,outside_boundary
+342,origin,"Piyush Point, Udhana",,NA,0.0,outside_boundary,outside_boundary
+342,destination,"Piyush Point, Udhana",,NA,0.0,outside_boundary,outside_boundary
+343,origin,"Ashirwad Nagar, Udhana",,NA,0.0,outside_boundary,outside_boundary
+343,destination,Ram Chowk,,NA,0.0,unresolved_location,unmatched
+344,origin,Panas,49,45,0.9033,road_max_length_overlap,ambiguous
+344,origin,Panas,46,94,0.0967,road_max_length_overlap,ambiguous
+344,destination,Shirdi,,NA,0.0,outside_boundary,outside_boundary
+345,origin,Yamuna Nagar,,NA,0.0,outside_boundary,outside_boundary
+345,destination,L.P. Savani Circle,34,59,1.0,road_max_length_overlap,mapped
+346,origin,Gondal,,NA,0.0,outside_boundary,outside_boundary
+346,destination,"Satyanagar Society, Udhna",,NA,0.0,outside_boundary,outside_boundary
+347,origin,Amban Nagar,,NA,0.0,outside_boundary,outside_boundary
+347,destination,Krishna Nagar Society,,NA,0.0,outside_boundary,outside_boundary
+348,origin,L.H. Road,,NA,0.0,outside_boundary,outside_boundary
+348,destination,"Milan Point, Althan",7201,50,1.0,road_max_length_overlap,mapped
+349,origin,"Vadod Gam, Bhestan",,NA,0.0,outside_boundary,outside_boundary
+349,destination,Pandesara Gidc,,NA,0.0,outside_boundary,outside_boundary
+350,origin,Amboli,,NA,0.0,outside_boundary,outside_boundary
+350,destination,Sosyo Circle,,NA,0.0,outside_boundary,outside_boundary
+351,origin,"Kamadh Infotech, Katargam",,NA,0.0,outside_boundary,outside_boundary
+351,destination,Aman Nagar,,NA,0.0,outside_boundary,outside_boundary
+352,origin,"Nilam Nagar, Mangal Nagar",,NA,0.0,outside_boundary,outside_boundary
+352,destination,Nathdwara,,NA,0.0,outside_boundary,outside_boundary
+353,origin,Gokul Dham,,NA,0.0,outside_boundary,outside_boundary
+353,destination,Civil Hospital,,NA,0.0,outside_boundary,outside_boundary
+354,origin,Rangoli Chowkdi,68,30,1.0,point_in_polygon,mapped
+354,destination,"Star Bazar, Adajan Gam",,NA,0.0,outside_boundary,outside_boundary
+355,origin,Patel Nagar,,NA,0.0,outside_boundary,outside_boundary
+355,destination,Palitana,,NA,0.0,outside_boundary,outside_boundary
+356,origin,Sizzling Salsa,,NA,0.0,outside_boundary,outside_boundary
+356,destination,KUDIYANA,,NA,0.0,outside_boundary,outside_boundary
+357,origin,Moti Ved,96,7,1.0,road_max_length_overlap,mapped
+357,destination,JHAGADIA,,NA,0.0,outside_boundary,outside_boundary
+358,origin,Aurangabad,,NA,0.0,outside_boundary,outside_boundary
+358,destination,"KEVAT CIRCLE, NANPURA",,NA,0.0,outside_boundary,outside_boundary
+359,origin,Bhatena,,NA,0.0,unresolved_location,unmatched
+359,destination,ELAV,,NA,0.0,outside_boundary,outside_boundary
+360,origin,Umarpada,,NA,0.0,outside_boundary,outside_boundary
+360,destination,"HAZIRA GAM, HAZIRA",,NA,0.0,outside_boundary,outside_boundary
+361,origin,Khambhat,,NA,0.0,outside_boundary,outside_boundary
+361,destination,"KUMBHARVAD, OLPAD",,NA,0.0,outside_boundary,outside_boundary
+362,origin,"Star Bazar, Adajan Gam",,NA,0.0,outside_boundary,outside_boundary
+362,destination,"KAVAS, HAZIRA",,NA,0.0,outside_boundary,outside_boundary
+363,origin,"Tirupati Nagar, Unn",,NA,0.0,outside_boundary,outside_boundary
+363,destination,"LIMLA, HAZIRA",,NA,0.0,outside_boundary,outside_boundary
+364,origin,Valak,,NA,0.0,outside_boundary,outside_boundary
+364,destination,"TGB CIRCLE, ADAJAN",,NA,0.0,outside_boundary,outside_boundary
+365,origin,"Srss Venus Hospital Rd, Rampura",,NA,0.0,outside_boundary,outside_boundary
+365,destination,"MUKTANAND NAGAR, ADAJAN",,NA,0.0,outside_boundary,outside_boundary
+366,origin,Malegaon,,NA,0.0,outside_boundary,outside_boundary
+366,destination,"SOMESHWARA ENCLAVE, VESU",,NA,0.0,outside_boundary,outside_boundary
+367,origin,Railway Station Area (Surat),,NA,0.0,outside_boundary,outside_boundary
+367,destination,SAVARKUNDLA,,NA,0.0,outside_boundary,outside_boundary
+368,origin,Ichchhapor,26,101,1.0,point_in_polygon,mapped
+368,destination,SARANGPUR,,NA,0.0,outside_boundary,outside_boundary
+369,origin,Harinagar,,NA,0.0,outside_boundary,outside_boundary
+369,destination,KOBA,,NA,0.0,outside_boundary,outside_boundary
+370,origin,Dabholi Circle,,NA,0.0,outside_boundary,outside_boundary
+370,destination,"KRIBHCO NAGAR, HAZIRA",,NA,0.0,unresolved_location,unmatched
+371,origin,"Laxman Nagar, Varachha",,NA,0.0,outside_boundary,outside_boundary
+371,destination,"PARSIWAD, ADAJAN",104,9,1.0,road_max_length_overlap,mapped
+372,origin,Krishna Nagar Society,,NA,0.0,outside_boundary,outside_boundary
+372,destination,"GSEG COLONY, HAZIRA",,NA,0.0,outside_boundary,outside_boundary
+373,origin,"Baroda Prestige, Varachha",24,103,1.0,road_max_length_overlap,mapped
+373,destination,SANJELI,,NA,0.0,outside_boundary,outside_boundary
+374,origin,Kheda,,NA,0.0,outside_boundary,outside_boundary
+374,destination,"MAAN DARWAJA, RING ROAD",80,38,1.0,road_max_length_overlap,mapped
+375,origin,Unn Patiya,85,69,1.0,road_max_length_overlap,mapped
+375,destination,"TADWADI, RANDER",36,15,1.0,point_in_polygon,mapped
+376,origin,Gothan,10,111,1.0,point_in_polygon,mapped
+376,destination,"ASNABAD, OLPAD",,NA,0.0,outside_boundary,outside_boundary
+377,origin,Dahej,,NA,0.0,outside_boundary,outside_boundary
+377,destination,"NANPURA, NANPURA",77,13,1.0,point_in_polygon,mapped
+378,origin,Talad,,NA,0.0,outside_boundary,outside_boundary
+378,destination,"MORA GAM, HAZIRA",10,111,1.0,point_in_polygon,mapped
+379,origin,Kevadia,,NA,0.0,outside_boundary,outside_boundary
+379,destination,"BHATLAI, HAZIRA",,NA,0.0,outside_boundary,outside_boundary
+380,origin,Sdj International College,4702,81,1.0,point_in_polygon,ambiguous
+380,destination,LIMBDI,,NA,0.0,outside_boundary,outside_boundary
+381,origin,Umra Gam,,NA,0.0,outside_boundary,outside_boundary
+381,destination,"NEW TEXTILE MARKET, RING ROAD",,NA,0.0,outside_boundary,outside_boundary
+382,origin,Pipodara,,NA,0.0,outside_boundary,outside_boundary
+382,destination,"ICHHAPOR GIDC, ICHHAPOR",,NA,0.0,outside_boundary,outside_boundary
+383,origin,New Textile Market,,NA,0.0,outside_boundary,outside_boundary
+383,destination,"SAGRAMPURA, MAJURA GATE",79,1,1.0,point_in_polygon,mapped
+384,origin,"Satyanagar Society, Udhna",,NA,0.0,outside_boundary,outside_boundary
+384,destination,MANGROL,,NA,0.0,outside_boundary,outside_boundary
+385,origin,Rani Talav,,NA,0.0,outside_boundary,outside_boundary
+385,destination,"PANKAJ NAGAR, ADAJAN",,NA,0.0,outside_boundary,outside_boundary
+386,origin,Sumul Dairy,70,19,0.5791,road_max_length_overlap,ambiguous
+386,origin,Sumul Dairy,63,17,0.4209,road_max_length_overlap,ambiguous
+386,destination,"JOTHAN, OLPAD",,NA,0.0,outside_boundary,outside_boundary
+387,origin,"Krishna Nagar, Singanpor",,NA,0.0,outside_boundary,outside_boundary
+387,destination,"SHARDA BEN CIRCLE, MAJURA GATE",,NA,0.0,outside_boundary,outside_boundary
+388,origin,"Archana Society, Singanpor",116,28,1.0,road_max_length_overlap,mapped
+388,destination,LAVACHHA,,NA,0.0,outside_boundary,outside_boundary
+389,origin,Sardar Vegetable Market,,NA,0.0,outside_boundary,outside_boundary
+389,destination,"RAJGARI, HAZIRA",,NA,0.0,outside_boundary,outside_boundary
+390,origin,Gir,,NA,0.0,outside_boundary,outside_boundary
+390,destination,KARANJ,,NA,0.0,outside_boundary,outside_boundary
+391,origin,Ghod Dod Road,,NA,0.0,outside_boundary,outside_boundary
+391,destination,"DABHOLI CHAR RASTA, KATARGAM",,NA,0.0,outside_boundary,outside_boundary
+392,origin,Sarsana,,NA,0.0,outside_boundary,outside_boundary
+392,destination,"GREEN ENCLAVE, ADAJAN",88,25,1.0,point_in_polygon,mapped
+393,origin,Sardar Nagar,,NA,0.0,unresolved_location,unmatched
+393,destination,"RAMNAGAR, RANDER",,NA,0.0,outside_boundary,outside_boundary
+394,origin,Ram Nagar,,NA,0.0,outside_boundary,outside_boundary
+394,destination,ANKOLVADI,,NA,0.0,unresolved_location,unmatched
+395,origin,Patan,,NA,0.0,outside_boundary,outside_boundary
+395,destination,"PRESIDENCY CIRCLE, ADAJAN",,NA,0.0,outside_boundary,outside_boundary
+396,origin,Dandi,69,14,0.8661,road_max_length_overlap,ambiguous
+396,origin,Dandi,117,60,0.1339,road_max_length_overlap,ambiguous
+396,destination,"AMAN NAGAR, RING ROAD",,NA,0.0,outside_boundary,outside_boundary
+397,origin,Bhatha,,NA,0.0,outside_boundary,outside_boundary
+397,destination,"SUMUL DAIRY, KATARGAM",70,19,0.5791,road_max_length_overlap,ambiguous
+397,destination,"SUMUL DAIRY, KATARGAM",63,17,0.4209,road_max_length_overlap,ambiguous
+398,origin,Aman Nagar,,NA,0.0,outside_boundary,outside_boundary
+398,destination,"MAJURA GATE, MAJURA GATE",,NA,0.0,outside_boundary,outside_boundary
+399,origin,Kamroli,,NA,0.0,unresolved_location,unmatched
+399,destination,"SAI ASHISH SOCIETY, CITY LIGHT",,NA,0.0,outside_boundary,outside_boundary
+400,origin,Bapa Sitaram Chowk,68,30,1.0,point_in_polygon,mapped
+400,destination,HALVAD,,NA,0.0,outside_boundary,outside_boundary
+401,origin,Delhi Gate,84,35,1.0,point_in_polygon,mapped
+401,destination,"ADAJAN PATIYA, ADAJAN",34,59,1.0,road_max_length_overlap,mapped
+402,origin,Songadh,,NA,0.0,outside_boundary,outside_boundary
+402,destination,"AROGYA NAGAR, ATHWA",,NA,0.0,outside_boundary,outside_boundary
+403,origin,Bhagwan Mahavir College,,NA,0.0,outside_boundary,outside_boundary
+403,destination,"DAMKA, HAZIRA",,NA,0.0,outside_boundary,outside_boundary
+404,origin,Sambha JI nagar,,NA,0.0,outside_boundary,outside_boundary
+404,destination,RAJNAGAR,,NA,0.0,outside_boundary,outside_boundary
+405,origin,"Punit Chowk, Gopipura",,NA,0.0,outside_boundary,outside_boundary
+405,destination,"GREEN TREES ROAD, ATHWA",,NA,0.0,outside_boundary,outside_boundary
+406,origin,"CHAUTA BAZAAR, CHOWK BAZAR",103,11,1.0,road_max_length_overlap,mapped
+406,destination,"RUSTAMPURA, RING ROAD",,NA,0.0,unresolved_location,unmatched
+407,origin,"MORABHAGAL, RANDER",69,14,1.0,point_in_polygon,mapped
+407,destination,SAPUTARA,,NA,0.0,outside_boundary,outside_boundary
+408,origin,"BAPA SITARAM CHOWK, VARACHHA",,NA,0.0,outside_boundary,outside_boundary
+408,destination,DIHEN,,NA,0.0,unresolved_location,unmatched
+409,origin,"GORAT, RANDER",,NA,0.0,outside_boundary,outside_boundary
+409,destination,"ADAJAN GAM, ADAJAN",,NA,0.0,outside_boundary,outside_boundary
+410,origin,"RAMPURA, CHOWK BAZAR",,NA,0.0,outside_boundary,outside_boundary
+410,destination,"KAILASH NAGAR, UDHNA",,NA,0.0,outside_boundary,outside_boundary
+411,origin,"KRIBHCO NAGAR, HAZIRA",,NA,0.0,unresolved_location,unmatched
+411,destination,"BHATHA GAM, ICHHAPOR",,NA,0.0,outside_boundary,outside_boundary
+412,origin,"MORA GAM, HAZIRA",10,111,1.0,point_in_polygon,mapped
+412,destination,"NEW CITY LIGHT, CITY LIGHT",,NA,0.0,outside_boundary,outside_boundary
+413,origin,"UMIYADHAM, VARACHHA",,NA,0.0,outside_boundary,outside_boundary
+413,destination,"ITI OLPAD, OLPAD",,NA,0.0,outside_boundary,outside_boundary
+414,origin,"CHIKUVADI, KATARGAM",,NA,0.0,unresolved_location,unmatched
+414,destination,"LALITA CHOWKDI, KATARGAM",68,30,1.0,point_in_polygon,mapped
+415,origin,"KASHI NAGAR, UDHNA",,NA,0.0,outside_boundary,outside_boundary
+415,destination,"ANUVRAT DWAR, CITY LIGHT",,NA,0.0,outside_boundary,outside_boundary
+416,origin,"KAMREJ, KAMREJ TALUKA",19,116,1.0,point_in_polygon,mapped
+416,destination,"SVNIT, ATHWA",,NA,0.0,unresolved_location,unmatched
+417,origin,"TUNKI, KATARGAM",,NA,0.0,outside_boundary,outside_boundary
+417,destination,"GANDHI CHOWK, KATARGAM",,NA,0.0,outside_boundary,outside_boundary
+418,origin,"ITI OLPAD, OLPAD",,NA,0.0,outside_boundary,outside_boundary
+418,destination,"BALAJI NAGAR SOCIETY, PIPLOD",,NA,0.0,outside_boundary,outside_boundary
+419,origin,"KHARWAWAD, NANPURA",,NA,0.0,unresolved_location,unmatched
+419,destination,"MINAXI WADI, KATARGAM",,NA,0.0,outside_boundary,outside_boundary
+420,origin,"SURAT RAILWAY STATION, SURAT",76,2,1.0,point_in_polygon,mapped
+420,destination,"RAMPURA, CHOWK BAZAR",,NA,0.0,outside_boundary,outside_boundary
+421,origin,"MAJURA GATE, MAJURA GATE",,NA,0.0,outside_boundary,outside_boundary
+421,destination,"ATHWA GATE, ATHWA",,NA,0.0,outside_boundary,outside_boundary
+422,origin,"SACHIN, SURAT",33,126,1.0,point_in_polygon,mapped
+422,destination,"RANDER GAM, RANDER",10,111,1.0,point_in_polygon,ambiguous
+423,origin,"UDHNA GAM, UDHNA",54,44,1.0,point_in_polygon,mapped
+423,destination,"KAPODRA PATIYA, VARACHHA",89,32,1.0,point_in_polygon,mapped
+424,origin,"ABHVA, SURAT",,NA,0.0,unresolved_location,unmatched
+424,destination,"SHIVAM NAGAR, PANDESARA",,NA,0.0,outside_boundary,outside_boundary
+425,origin,"DAMKA, HAZIRA",,NA,0.0,outside_boundary,outside_boundary
+425,destination,"ALTHAN, SURAT",5101,49,1.0,point_in_polygon,mapped
+426,origin,"PUNAGAM, SURAT",,NA,0.0,unresolved_location,unmatched
+426,destination,"RUDRAPURA, NANPURA",,NA,0.0,outside_boundary,outside_boundary
+427,origin,"AMROLI, SURAT",55,43,0.8222,road_max_length_overlap,ambiguous
+427,origin,"AMROLI, SURAT",111,41,0.1778,road_max_length_overlap,ambiguous
+427,destination,"SITANAGAR, VARACHHA",86,68,1.0,road_max_length_overlap,mapped
+428,origin,ANTROLI,,NA,0.0,outside_boundary,outside_boundary
+428,destination,,,NA,0.0,empty_value,unmatched
+429,origin,"UGAT, JAHANGIRABAD",,NA,0.0,outside_boundary,outside_boundary
+429,destination,,,NA,0.0,empty_value,unmatched
+430,origin,"SUMUL DAIRY, KATARGAM",70,19,0.5791,road_max_length_overlap,ambiguous
+430,origin,"SUMUL DAIRY, KATARGAM",63,17,0.4209,road_max_length_overlap,ambiguous
+430,destination,,,NA,0.0,empty_value,unmatched
+431,origin,SUVALI,,NA,0.0,outside_boundary,outside_boundary
+431,destination,,,NA,0.0,empty_value,unmatched
+432,origin,"JAFRABAD, OLPAD",,NA,0.0,outside_boundary,outside_boundary
+432,destination,,,NA,0.0,empty_value,unmatched
+433,origin,"ADAJAN GAM, ADAJAN",,NA,0.0,outside_boundary,outside_boundary
+433,destination,,,NA,0.0,empty_value,unmatched
+434,origin,"MUKTANAND NAGAR, ADAJAN",,NA,0.0,outside_boundary,outside_boundary
+434,destination,,,NA,0.0,empty_value,unmatched
+435,origin,"ASNABAD, OLPAD",,NA,0.0,outside_boundary,outside_boundary
+435,destination,,,NA,0.0,empty_value,unmatched
+436,origin,"OLPAD GAM, OLPAD",,NA,0.0,outside_boundary,outside_boundary
+436,destination,,,NA,0.0,empty_value,unmatched
+437,origin,"SAI ASHISH SOCIETY, OLPAD",,NA,0.0,outside_boundary,outside_boundary
+437,destination,,,NA,0.0,empty_value,unmatched
+438,origin,"UDHNA TEEN RASTA, UDHNA",,NA,0.0,outside_boundary,outside_boundary
+438,destination,,,NA,0.0,empty_value,unmatched
+439,origin,"PRESIDENCY CIRCLE, ADAJAN",,NA,0.0,outside_boundary,outside_boundary
+439,destination,,,NA,0.0,empty_value,unmatched
+440,origin,"ALTHAN, SURAT",5101,49,1.0,point_in_polygon,mapped
+440,destination,,,NA,0.0,empty_value,unmatched
+441,origin,"RAMNAGAR, RANDER",,NA,0.0,outside_boundary,outside_boundary
+441,destination,,,NA,0.0,empty_value,unmatched
+442,origin,"SAGRAMPURA, MAJURA GATE",79,1,1.0,point_in_polygon,mapped
+442,destination,,,NA,0.0,empty_value,unmatched
+443,origin,"PRABHUDARSHAN SOCIETY, JAHANGIRABAD",,NA,0.0,outside_boundary,outside_boundary
+443,destination,,,NA,0.0,empty_value,unmatched
+444,origin,"ORMA, OLPAD",,NA,0.0,outside_boundary,outside_boundary
+444,destination,,,NA,0.0,empty_value,unmatched
+445,origin,"HARINAGAR, UDHNA",,NA,0.0,outside_boundary,outside_boundary
+445,destination,,,NA,0.0,empty_value,unmatched
+446,origin,"ADAJAN PATIYA, ADAJAN",34,59,1.0,road_max_length_overlap,mapped
+446,destination,,,NA,0.0,empty_value,unmatched
+447,origin,"JAHANGIRABAD, JAHANGIRABAD",,NA,0.0,outside_boundary,outside_boundary
+447,destination,,,NA,0.0,empty_value,unmatched
+448,origin,"RAM NAGAR CHAR RASTA, RANDER",,NA,0.0,outside_boundary,outside_boundary
+448,destination,,,NA,0.0,empty_value,unmatched
+449,origin,"PAL RTO, PAL",,NA,0.0,outside_boundary,outside_boundary
+449,destination,,,NA,0.0,empty_value,unmatched
+450,origin,"KAVAS, HAZIRA",,NA,0.0,outside_boundary,outside_boundary
+450,destination,,,NA,0.0,empty_value,unmatched
+451,origin,"KOSAM, OLPAD",,NA,0.0,outside_boundary,outside_boundary
+451,destination,,,NA,0.0,empty_value,unmatched
+452,origin,"BHATAR, BHATAR",51,48,0.999,road_max_length_overlap,ambiguous
+452,origin,"BHATAR, BHATAR",52,46,0.001,road_max_length_overlap,ambiguous
+452,destination,,,NA,0.0,empty_value,unmatched
+453,origin,"RUDRAPURA, NANPURA",,NA,0.0,outside_boundary,outside_boundary
+453,destination,,,NA,0.0,empty_value,unmatched
+454,origin,RAJNAGAR,,NA,0.0,outside_boundary,outside_boundary
+454,destination,,,NA,0.0,empty_value,unmatched
+455,origin,"LALITA CHOWKDI, KATARGAM",68,30,1.0,point_in_polygon,mapped
+455,destination,,,NA,0.0,empty_value,unmatched
+456,origin,JHAGADIA,,NA,0.0,outside_boundary,outside_boundary
+456,destination,,,NA,0.0,empty_value,unmatched
+457,origin,MANGROL,,NA,0.0,outside_boundary,outside_boundary
+457,destination,,,NA,0.0,empty_value,unmatched
+458,origin,MANDROI,,NA,0.0,unresolved_location,unmatched
+458,destination,,,NA,0.0,empty_value,unmatched
+459,origin,"ICHHAPOR GIDC, ICHHAPOR",,NA,0.0,outside_boundary,outside_boundary
+459,destination,,,NA,0.0,empty_value,unmatched
+460,origin,HANSOT,,NA,0.0,outside_boundary,outside_boundary
+460,destination,,,NA,0.0,empty_value,unmatched
+461,origin,"VARIYALI BAZAR, CHOWK BAZAR",,NA,0.0,outside_boundary,outside_boundary
+461,destination,,,NA,0.0,empty_value,unmatched
+462,origin,"B R PARK, JAHANGIRPURA",54,44,1.0,point_in_polygon,mapped
+462,destination,,,NA,0.0,empty_value,unmatched
+463,origin,"LIMLA, HAZIRA",,NA,0.0,outside_boundary,outside_boundary
+463,destination,,,NA,0.0,empty_value,unmatched
+464,origin,"JIVKOR NAGAR, BHATAR",,NA,0.0,outside_boundary,outside_boundary
+464,destination,,,NA,0.0,empty_value,unmatched
+465,origin,"KRISHNA HOSPITAL CIRCLE, PARVAT PATIYA",,NA,0.0,outside_boundary,outside_boundary
+465,destination,,,NA,0.0,empty_value,unmatched
+466,origin,"GANDHI KUTIR, BHATAR",,NA,0.0,outside_boundary,outside_boundary
+466,destination,,,NA,0.0,empty_value,unmatched
+467,origin,"DINDOLI, SURAT",110,72,1.0,point_in_polygon,mapped
+467,destination,,,NA,0.0,empty_value,unmatched
+468,origin,"AROGYA NAGAR, ATHWA",,NA,0.0,outside_boundary,outside_boundary
+468,destination,,,NA,0.0,empty_value,unmatched
+469,origin,KACHHOL,,NA,0.0,outside_boundary,outside_boundary
+469,destination,,,NA,0.0,empty_value,unmatched
+470,origin,"RANDER GAM, RANDER",10,111,1.0,point_in_polygon,ambiguous
+470,destination,,,NA,0.0,empty_value,unmatched
+471,origin,"BEGAMPURA, CHOWK BAZAR",,NA,0.0,outside_boundary,outside_boundary
+471,destination,,,NA,0.0,empty_value,unmatched
+472,origin,"SHYAM BABA MANDIR, VESU",,NA,0.0,outside_boundary,outside_boundary
+472,destination,,,NA,0.0,empty_value,unmatched
+473,origin,"OLPAD COLLEGE ROAD, OLPAD",,NA,0.0,outside_boundary,outside_boundary
+473,destination,,,NA,0.0,empty_value,unmatched
+474,origin,"HONEY PARK ROAD, ADAJAN",,NA,0.0,outside_boundary,outside_boundary
+474,destination,,,NA,0.0,empty_value,unmatched
+475,origin,"PAL GAM, PAL",,NA,0.0,outside_boundary,outside_boundary
+475,destination,,,NA,0.0,empty_value,unmatched
+476,origin,"VALINATH CHOWK, KATARGAM",,NA,0.0,outside_boundary,outside_boundary
+476,destination,,,NA,0.0,empty_value,unmatched
+477,origin,"JALARAM SOCIETY, ADAJAN",,NA,0.0,outside_boundary,outside_boundary
+477,destination,,,NA,0.0,empty_value,unmatched
+478,origin,"BHATHA GAM, ICHHAPOR",,NA,0.0,outside_boundary,outside_boundary
+478,destination,,,NA,0.0,empty_value,unmatched
+479,origin,"SALIMABAD SOCIETY, RANDER",90,33,1.0,point_in_polygon,mapped
+479,destination,,,NA,0.0,empty_value,unmatched
+480,origin,"OLD GIDC, KATARGAM",,NA,0.0,outside_boundary,outside_boundary
+480,destination,,,NA,0.0,empty_value,unmatched
+481,origin,"GREEN ENCLAVE, ADAJAN",88,25,1.0,point_in_polygon,mapped
+481,destination,,,NA,0.0,empty_value,unmatched
+482,origin,"PANDOL, VED ROAD",,NA,0.0,outside_boundary,outside_boundary
+482,destination,,,NA,0.0,empty_value,unmatched
+483,origin,"GREEN TREES ROAD, ATHWA",,NA,0.0,outside_boundary,outside_boundary
+483,destination,,,NA,0.0,empty_value,unmatched
+484,origin,"TGB CIRCLE, ADAJAN",,NA,0.0,outside_boundary,outside_boundary
+484,destination,,,NA,0.0,empty_value,unmatched
+485,origin,"AMAN NAGAR, RING ROAD",,NA,0.0,outside_boundary,outside_boundary
+485,destination,,,NA,0.0,empty_value,unmatched
+486,origin,"GOKUL DHAM, PAL",,NA,0.0,unresolved_location,unmatched
+486,destination,,,NA,0.0,empty_value,unmatched
+487,origin,"VESU GAM, VESU",42,91,1.0,road_max_length_overlap,mapped
+487,destination,,,NA,0.0,empty_value,unmatched
+488,origin,"RUSTAMPURA, RING ROAD",,NA,0.0,unresolved_location,unmatched
+488,destination,,,NA,0.0,empty_value,unmatched
+489,origin,"KUMBHARVAD, OLPAD",,NA,0.0,outside_boundary,outside_boundary
+489,destination,,,NA,0.0,empty_value,unmatched
+490,origin,"SANJIVANI CIRCLE, BHATAR",34,59,1.0,road_max_length_overlap,ambiguous
+490,destination,,,NA,0.0,empty_value,unmatched
+491,origin,"MAAN DARWAJA, RING ROAD",80,38,1.0,road_max_length_overlap,mapped
+491,destination,,,NA,0.0,empty_value,unmatched
+492,origin,"NEW TEXTILE MARKET, RING ROAD",,NA,0.0,outside_boundary,outside_boundary
+492,destination,,,NA,0.0,empty_value,unmatched
+493,origin,"PARVAT PATIYA, PARVAT PATIYA",,NA,0.0,outside_boundary,outside_boundary
+493,destination,,,NA,0.0,empty_value,unmatched
+494,origin,"PARSIWAD, ADAJAN",104,9,1.0,road_max_length_overlap,mapped
+494,destination,,,NA,0.0,empty_value,unmatched
+495,origin,"VADOD, OLPAD",,NA,0.0,outside_boundary,outside_boundary
+495,destination,,,NA,0.0,empty_value,unmatched
+496,origin,"PALANPUR PATIA, RANDER",34,59,1.0,point_in_polygon,ambiguous
+496,destination,,,NA,0.0,empty_value,unmatched
+497,origin,"TIN BATTI CIRCLE, GOPIPURA",,NA,0.0,outside_boundary,outside_boundary
+497,destination,,,NA,0.0,empty_value,unmatched
+498,origin,"BHATLAI, HAZIRA",,NA,0.0,outside_boundary,outside_boundary
+498,destination,,,NA,0.0,empty_value,unmatched
+499,origin,"GOPIPURA, CHOWK BAZAR",79,1,1.0,road_max_length_overlap,mapped
+499,destination,,,NA,0.0,empty_value,unmatched
+500,origin,"ISKCON TEMPLE, JAHANGIRPURA",42,91,1.0,road_max_length_overlap,mapped
+500,destination,,,NA,0.0,empty_value,unmatched
+501,origin,"KATARGAM GAM, KATARGAM",,NA,0.0,outside_boundary,outside_boundary
+501,destination,,,NA,0.0,empty_value,unmatched
+502,origin,"GSEG COLONY, HAZIRA",,NA,0.0,outside_boundary,outside_boundary
+502,destination,,,NA,0.0,empty_value,unmatched
+503,origin,NATHDWARA,,NA,0.0,outside_boundary,outside_boundary
+503,destination,,,NA,0.0,empty_value,unmatched
+504,origin,LAVACHHA,,NA,0.0,outside_boundary,outside_boundary
+504,destination,,,NA,0.0,empty_value,unmatched
+505,origin,"MINAXI WADI, KATARGAM",,NA,0.0,outside_boundary,outside_boundary
+505,destination,,,NA,0.0,empty_value,unmatched
+506,origin,"KEVAT CIRCLE, NANPURA",,NA,0.0,outside_boundary,outside_boundary
+506,destination,,,NA,0.0,empty_value,unmatched
+507,origin,"RAJGARI, HAZIRA",,NA,0.0,outside_boundary,outside_boundary
+507,destination,,,NA,0.0,empty_value,unmatched
+508,origin,"KUBERNAGAR, KATARGAM",,NA,0.0,outside_boundary,outside_boundary
+508,destination,,,NA,0.0,empty_value,unmatched
+509,origin,"SHARDA BEN CIRCLE, MAJURA GATE",,NA,0.0,outside_boundary,outside_boundary
+509,destination,,,NA,0.0,empty_value,unmatched
+510,origin,"PANKAJ NAGAR, ADAJAN",,NA,0.0,outside_boundary,outside_boundary
+510,destination,,,NA,0.0,empty_value,unmatched
+511,origin,"CHANDRAMANI SOCIETY, CITY LIGHT",,NA,0.0,outside_boundary,outside_boundary
+511,destination,,,NA,0.0,empty_value,unmatched
+512,origin,"UMA BHAWAN SOCIETY, BHATAR",90,33,1.0,point_in_polygon,ambiguous
+512,destination,,,NA,0.0,empty_value,unmatched
+513,origin,"TADWADI, RANDER",36,15,1.0,point_in_polygon,mapped
+513,destination,,,NA,0.0,empty_value,unmatched
+514,origin,"SARVODAY NAGAR, UDHNA",,NA,0.0,outside_boundary,outside_boundary
+514,destination,,,NA,0.0,empty_value,unmatched
+515,origin,"KOSAD, SURAT",118,62,1.0,point_in_polygon,ambiguous
+515,destination,,,NA,0.0,empty_value,unmatched
+516,origin,"LABHESHWAR CHOWK, VARACHHA",93,34,1.0,point_in_polygon,mapped
+516,destination,,,NA,0.0,empty_value,unmatched
+517,origin,"BHAGWAN MAHAVIR UNIVERSITY, VESU",,NA,0.0,outside_boundary,outside_boundary
+517,destination,,,NA,0.0,empty_value,unmatched
+518,origin,"PALANPUR JAKATNAKA, PAL",,NA,0.0,outside_boundary,outside_boundary
+518,destination,,,NA,0.0,empty_value,unmatched
+519,origin,SHAMLAJI,,NA,0.0,outside_boundary,outside_boundary
+519,destination,,,NA,0.0,empty_value,unmatched
+520,origin,"GOVALAK, PANDESARA",,NA,0.0,unresolved_location,unmatched
+520,destination,,,NA,0.0,empty_value,unmatched
+521,origin,"NEM NAGAR, PANDESARA",,NA,0.0,outside_boundary,outside_boundary
+521,destination,,,NA,0.0,empty_value,unmatched
+522,origin,ANKOLVADI,,NA,0.0,unresolved_location,unmatched
+522,destination,,,NA,0.0,empty_value,unmatched
+523,origin,"NANPURA, NANPURA",77,13,1.0,point_in_polygon,mapped
+523,destination,,,NA,0.0,empty_value,unmatched
+524,origin,"SOSYO CIRCLE, UDHNA",73,22,1.0,road_max_length_overlap,mapped
+524,destination,,,NA,0.0,empty_value,unmatched
+525,origin,HALVAD,,NA,0.0,outside_boundary,outside_boundary
+525,destination,,,NA,0.0,empty_value,unmatched
+526,origin,JUNAGADH,,NA,0.0,outside_boundary,outside_boundary
+526,destination,,,NA,0.0,empty_value,unmatched
+527,origin,SAPUTARA,,NA,0.0,outside_boundary,outside_boundary
+527,destination,,,NA,0.0,empty_value,unmatched

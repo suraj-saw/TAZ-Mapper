@@ -66,6 +66,20 @@ export const api = {
     return handleResponse<GeoJSON.FeatureCollection>(res);
   },
 
+  async deleteDataset(datasetId: string): Promise<void> {
+    const res = await fetch(`${API_BASE}/taz/datasets/${datasetId}/`, { method: "DELETE" });
+    if (!res.ok) {
+      let msg = `Request failed (${res.status})`;
+      try {
+        const err = await res.json();
+        msg = err.error || err.detail || JSON.stringify(err);
+      } catch {
+        // keep default message
+      }
+      throw new Error(msg);
+    }
+  },
+
   async listUploads(datasetId?: string): Promise<ODUpload[]> {
     const url = datasetId ? `${API_BASE}/od/uploads/?dataset=${datasetId}` : `${API_BASE}/od/uploads/`;
     const res = await fetch(url);
@@ -124,7 +138,7 @@ export const api = {
   },
 
   exportUrl(uploadId: string, format: "xlsx" | "csv" | "weighted_csv"): string {
-    return `${API_BASE}/od/uploads/${uploadId}/export/?format=${format}`;
+    return `${API_BASE}/od/uploads/${uploadId}/export/?file_format=${format}`;
   },
 
   async testResolve(payload: { query: string; dataset_id?: string; state?: string; city?: string }) {
